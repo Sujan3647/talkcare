@@ -70,7 +70,7 @@ export default function ServiceSlider() {
                             <h3 className="service-title">Individual counseling</h3>
                           </div>
                           <div className="service-desc-box">
-                            <p className="service-desc">Personalized support for mental health, therapy for individual needs.</p>
+                            <p className="service-desc">Personalized support for mental health, Online Counselling for individual needs.</p>
                           </div>
                         </div>
                       </Link>
@@ -118,7 +118,7 @@ export default function ServiceSlider() {
                             <h3 className="service-title">Family counseling</h3>
                           </div>
                           <div className="service-desc-box">
-                            <p className="service-desc">Family therapy focuses on the family as a whole, helping members understand.</p>
+                            <p className="service-desc">Family counselling focuses on the family as a whole, helping members understand.</p>
                           </div>
                         </div>
                       </Link>

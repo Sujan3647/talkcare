@@ -25,8 +25,8 @@ function Logo() {
             className: "logo-block w-nav-brand w--current",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
                 loading: "lazy",
-                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/691eb74237fc50a9995fa6e9_e090fa747fa586e1d8c451b05bb08e5c_logo.svg",
-                alt: "Logo light",
+                src: "/talkcarelogo.svg",
+                alt: "Talkcare Logo",
                 className: "logo"
             }, void 0, false, {
                 fileName: "[project]/components/header/Logo.tsx",
@@ -330,7 +330,7 @@ function Navigation() {
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                     className: "nav-submenu-item",
                                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
-                                                        href: "/blogs/building-healthier-relationships-through-therapy",
+                                                        href: "/blogs/building-healthier-relationships-through-counselling",
                                                         className: "submenu-link w-inline-block",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -338,7 +338,7 @@ function Navigation() {
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/header/Navigation.tsx",
                                                                 lineNumber: 28,
-                                                                columnNumber: 162
+                                                                columnNumber: 166
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                 className: "submenu-text",
@@ -346,7 +346,7 @@ function Navigation() {
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/header/Navigation.tsx",
                                                                 lineNumber: 28,
-                                                                columnNumber: 197
+                                                                columnNumber: 201
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
@@ -1428,7 +1428,7 @@ function ServiceTitle() {
                     "Personalized ",
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                         className: "title-span",
-                        children: "therapy & counseling"
+                        children: "online counseling"
                     }, void 0, false, {
                         fileName: "[project]/components/service/ServiceTitle.tsx",
                         lineNumber: 6,
@@ -1438,7 +1438,7 @@ function ServiceTitle() {
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                         fileName: "[project]/components/service/ServiceTitle.tsx",
                         lineNumber: 6,
-                        columnNumber: 120
+                        columnNumber: 113
                     }, this)
                 ]
             }, void 0, true, {
@@ -1778,7 +1778,7 @@ function ServiceSlider() {
                                                                     className: "service-desc-box",
                                                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                         className: "service-desc",
-                                                                        children: "Personalized support for mental health, therapy for individual needs."
+                                                                        children: "Personalized support for mental health, Online Counselling for individual needs."
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/service/ServiceSlider.tsx",
                                                                         lineNumber: 73,
@@ -2002,7 +2002,7 @@ function ServiceSlider() {
                                                                     className: "service-desc-box",
                                                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                                         className: "service-desc",
-                                                                        children: "Family therapy focuses on the family as a whole, helping members understand."
+                                                                        children: "Family counselling focuses on the family as a whole, helping members understand."
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/service/ServiceSlider.tsx",
                                                                         lineNumber: 121,
@@ -2301,7 +2301,7 @@ function Counter() {
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                                 className: "counter-title",
-                                                children: "Therapy hours completed"
+                                                children: "Counselling hours completed"
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Counter.tsx",
                                                 lineNumber: 1,
@@ -2313,15 +2313,15 @@ function Counter() {
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Counter.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 536
+                                                columnNumber: 540
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                 className: "counter-desc style2",
-                                                children: "Hundreds of therapy hours completed, delivering consistent, confidential, and client-centered mental health support."
+                                                children: "Hundreds of Counselling hours completed, delivering consistent, confidential, and client-centered mental health support."
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Counter.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 583
+                                                columnNumber: 587
                                             }, this)
                                         ]
                                     }, void 0, true, {
@@ -2334,11 +2334,11 @@ function Counter() {
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                                 className: "counter-title",
-                                                children: "Positive life changes"
+                                                children: "Positive life"
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Counter.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 786
+                                                columnNumber: 794
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                 className: "counter-number style2",
@@ -2360,7 +2360,7 @@ function Counter() {
                                     }, void 0, true, {
                                         fileName: "[project]/components/Counter.tsx",
                                         lineNumber: 1,
-                                        columnNumber: 744
+                                        columnNumber: 752
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         className: "counter-title-box title3",
@@ -2400,7 +2400,7 @@ function Counter() {
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                                 className: "counter-title",
-                                                children: "Therapy sessions completed"
+                                                children: "Counselling sessions completed"
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Counter.tsx",
                                                 lineNumber: 1,
@@ -2408,19 +2408,19 @@ function Counter() {
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                 className: "counter-number style2",
-                                                children: "3K+"
+                                                children: "1K+"
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Counter.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 1469
+                                                columnNumber: 1473
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                 className: "counter-desc style2",
-                                                children: "Our completed therapy sessions have helped clients improve emotional balance, confidence, and everyday resilience."
+                                                children: "Our completed counselling sessions have helped clients improve emotional balance, confidence, and everyday resilience."
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Counter.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 1515
+                                                columnNumber: 1519
                                             }, this)
                                         ]
                                     }, void 0, true, {
@@ -2437,7 +2437,7 @@ function Counter() {
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Counter.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 1716
+                                                columnNumber: 1724
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                 className: "counter-number style2",
@@ -2445,7 +2445,7 @@ function Counter() {
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Counter.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 1776
+                                                columnNumber: 1784
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                 className: "counter-desc style2",
@@ -2453,13 +2453,13 @@ function Counter() {
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Counter.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 1823
+                                                columnNumber: 1831
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/Counter.tsx",
                                         lineNumber: 1,
-                                        columnNumber: 1674
+                                        columnNumber: 1682
                                     }, this)
                                 ]
                             }, void 0, true, {
@@ -2484,20 +2484,20 @@ function Counter() {
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Counter.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 2129
+                                                columnNumber: 2137
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 className: "image-overlay"
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Counter.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 2644
+                                                columnNumber: 2652
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/Counter.tsx",
                                         lineNumber: 1,
-                                        columnNumber: 2094
+                                        columnNumber: 2102
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         className: "counter-number-inner",
@@ -2510,12 +2510,12 @@ function Counter() {
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/Counter.tsx",
                                                     lineNumber: 1,
-                                                    columnNumber: 2761
+                                                    columnNumber: 2769
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Counter.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 2725
+                                                columnNumber: 2733
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 className: "counter-number-box",
@@ -2525,12 +2525,12 @@ function Counter() {
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/Counter.tsx",
                                                     lineNumber: 1,
-                                                    columnNumber: 2850
+                                                    columnNumber: 2858
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Counter.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 2814
+                                                columnNumber: 2822
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 className: "counter-number-box",
@@ -2540,27 +2540,27 @@ function Counter() {
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/Counter.tsx",
                                                     lineNumber: 1,
-                                                    columnNumber: 2938
+                                                    columnNumber: 2946
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Counter.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 2902
+                                                columnNumber: 2910
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 className: "counter-number-box",
                                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                     className: "counter-number count4",
-                                                    children: "3K+"
+                                                    children: "1K+"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/Counter.tsx",
                                                     lineNumber: 1,
-                                                    columnNumber: 3026
+                                                    columnNumber: 3034
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Counter.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 2990
+                                                columnNumber: 2998
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 className: "counter-number-box",
@@ -2570,24 +2570,24 @@ function Counter() {
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/Counter.tsx",
                                                     lineNumber: 1,
-                                                    columnNumber: 3114
+                                                    columnNumber: 3122
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Counter.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 3078
+                                                columnNumber: 3086
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/Counter.tsx",
                                         lineNumber: 1,
-                                        columnNumber: 2687
+                                        columnNumber: 2695
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/Counter.tsx",
                                 lineNumber: 1,
-                                columnNumber: 1998
+                                columnNumber: 2006
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 id: "w-node-e42cbda7-1e1b-80a6-0174-4bd79e61edbf-c4d82a63",
@@ -2597,16 +2597,16 @@ function Counter() {
                                         className: "counter-text-box desc1",
                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             className: "counter-desc",
-                                            children: "Hundreds of therapy hours completed, delivering consistent, confidential, and client-centered mental health support."
+                                            children: "Hundreds of Counselling hours completed, delivering consistent, confidential, and client-centered mental health support."
                                         }, void 0, false, {
                                             fileName: "[project]/components/Counter.tsx",
                                             lineNumber: 1,
-                                            columnNumber: 3312
+                                            columnNumber: 3320
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/components/Counter.tsx",
                                         lineNumber: 1,
-                                        columnNumber: 3272
+                                        columnNumber: 3280
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         className: "counter-text-box desc2",
@@ -2616,12 +2616,12 @@ function Counter() {
                                         }, void 0, false, {
                                             fileName: "[project]/components/Counter.tsx",
                                             lineNumber: 1,
-                                            columnNumber: 3506
+                                            columnNumber: 3518
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/components/Counter.tsx",
                                         lineNumber: 1,
-                                        columnNumber: 3466
+                                        columnNumber: 3478
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         className: "counter-text-box desc3",
@@ -2631,27 +2631,27 @@ function Counter() {
                                         }, void 0, false, {
                                             fileName: "[project]/components/Counter.tsx",
                                             lineNumber: 1,
-                                            columnNumber: 3700
+                                            columnNumber: 3712
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/components/Counter.tsx",
                                         lineNumber: 1,
-                                        columnNumber: 3660
+                                        columnNumber: 3672
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         className: "counter-text-box desc4",
                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             className: "counter-desc",
-                                            children: "Our completed therapy sessions have helped clients improve emotional balance, confidence, and everyday resilience."
+                                            children: "Our completed counselling sessions have helped clients improve emotional balance, confidence, and everyday resilience."
                                         }, void 0, false, {
                                             fileName: "[project]/components/Counter.tsx",
                                             lineNumber: 1,
-                                            columnNumber: 3902
+                                            columnNumber: 3914
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/components/Counter.tsx",
                                         lineNumber: 1,
-                                        columnNumber: 3862
+                                        columnNumber: 3874
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         className: "counter-text-box desc5",
@@ -2661,18 +2661,18 @@ function Counter() {
                                         }, void 0, false, {
                                             fileName: "[project]/components/Counter.tsx",
                                             lineNumber: 1,
-                                            columnNumber: 4094
+                                            columnNumber: 4110
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/components/Counter.tsx",
                                         lineNumber: 1,
-                                        columnNumber: 4054
+                                        columnNumber: 4070
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/Counter.tsx",
                                 lineNumber: 1,
-                                columnNumber: 3179
+                                columnNumber: 3187
                             }, this)
                         ]
                     }, void 0, true, {
@@ -3672,7 +3672,7 @@ function Testimonials() {
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("blockquote", {
                                                                 className: "textimonial-quote",
-                                                                children: "A Therapy gave me the strength to process my grief with compassion instead of fear.I’ve learned that healing doesn’t mean forgetting — it means remembering with peace.”"
+                                                                children: "A counselling gave me the strength to process my grief with compassion instead of fear.I’ve learned that healing doesn’t mean forgetting — it means remembering with peace.”"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                 lineNumber: 15,
@@ -3680,11 +3680,11 @@ function Testimonials() {
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                 className: "testimonial-author-name",
-                                                                children: "-  Juliana D."
+                                                                children: "-  Sourav Namasutra"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                 lineNumber: 15,
-                                                                columnNumber: 295
+                                                                columnNumber: 299
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
@@ -3719,21 +3719,21 @@ function Testimonials() {
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/Testimonials.tsx",
                                                         lineNumber: 15,
-                                                        columnNumber: 508
+                                                        columnNumber: 518
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                         className: "testimonial-title",
-                                                        children: "Couples therapy"
+                                                        children: "Couples counselling"
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/Testimonials.tsx",
                                                         lineNumber: 15,
-                                                        columnNumber: 723
+                                                        columnNumber: 733
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/Testimonials.tsx",
                                                 lineNumber: 15,
-                                                columnNumber: 462
+                                                columnNumber: 472
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 className: "testimonial-bottom-box",
@@ -3748,12 +3748,12 @@ function Testimonials() {
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/Testimonials.tsx",
                                                             lineNumber: 15,
-                                                            columnNumber: 855
+                                                            columnNumber: 869
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/Testimonials.tsx",
                                                         lineNumber: 15,
-                                                        columnNumber: 823
+                                                        columnNumber: 837
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         className: "textimonial-quote-box",
@@ -3768,7 +3768,10 @@ function Testimonials() {
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                 className: "testimonial-author-name",
-                                                                children: "-  Marvin & Rhea"
+                                                                style: {
+                                                                    whiteSpace: "nowrap"
+                                                                },
+                                                                children: "-  Chayanika Saha & Tanmoy Das"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                 lineNumber: 16,
@@ -3784,13 +3787,13 @@ function Testimonials() {
                                             }, void 0, true, {
                                                 fileName: "[project]/components/Testimonials.tsx",
                                                 lineNumber: 15,
-                                                columnNumber: 783
+                                                columnNumber: 797
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/Testimonials.tsx",
                                         lineNumber: 15,
-                                        columnNumber: 373
+                                        columnNumber: 383
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         "data-w-id": "7c667482-57a4-1dff-0eca-95b6dfcb187b",
@@ -3807,21 +3810,21 @@ function Testimonials() {
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/Testimonials.tsx",
                                                         lineNumber: 16,
-                                                        columnNumber: 448
+                                                        columnNumber: 495
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                         className: "testimonial-title",
-                                                        children: "Self-Esteem therapy"
+                                                        children: "Self-Esteem counselling"
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/Testimonials.tsx",
                                                         lineNumber: 16,
-                                                        columnNumber: 663
+                                                        columnNumber: 710
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/Testimonials.tsx",
                                                 lineNumber: 16,
-                                                columnNumber: 400
+                                                columnNumber: 447
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 className: "testimonial-bottom-box",
@@ -3836,12 +3839,12 @@ function Testimonials() {
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/Testimonials.tsx",
                                                             lineNumber: 16,
-                                                            columnNumber: 799
+                                                            columnNumber: 850
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/Testimonials.tsx",
                                                         lineNumber: 16,
-                                                        columnNumber: 767
+                                                        columnNumber: 818
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         className: "textimonial-quote-box",
@@ -3856,7 +3859,7 @@ function Testimonials() {
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                 className: "testimonial-author-name",
-                                                                children: "-  Mr. Smith L"
+                                                                children: "-  Aditya Srivastava"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                 lineNumber: 17,
@@ -3872,13 +3875,13 @@ function Testimonials() {
                                             }, void 0, true, {
                                                 fileName: "[project]/components/Testimonials.tsx",
                                                 lineNumber: 16,
-                                                columnNumber: 727
+                                                columnNumber: 778
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/Testimonials.tsx",
                                         lineNumber: 16,
-                                        columnNumber: 311
+                                        columnNumber: 358
                                     }, this)
                                 ]
                             }, void 0, true, {
@@ -3905,7 +3908,7 @@ function Testimonials() {
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/Testimonials.tsx",
                                                         lineNumber: 17,
-                                                        columnNumber: 538
+                                                        columnNumber: 544
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                         className: "testimonial-title",
@@ -3913,13 +3916,13 @@ function Testimonials() {
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/Testimonials.tsx",
                                                         lineNumber: 17,
-                                                        columnNumber: 753
+                                                        columnNumber: 759
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/Testimonials.tsx",
                                                 lineNumber: 17,
-                                                columnNumber: 490
+                                                columnNumber: 496
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 className: "testimonial-bottom-box",
@@ -3934,12 +3937,12 @@ function Testimonials() {
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/Testimonials.tsx",
                                                             lineNumber: 17,
-                                                            columnNumber: 891
+                                                            columnNumber: 897
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/Testimonials.tsx",
                                                         lineNumber: 17,
-                                                        columnNumber: 859
+                                                        columnNumber: 865
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         className: "textimonial-quote-box",
@@ -3954,7 +3957,7 @@ function Testimonials() {
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                 className: "testimonial-author-name",
-                                                                children: "-  Daniel ortiz"
+                                                                children: "-  Atul Anand"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                 lineNumber: 18,
@@ -3970,13 +3973,13 @@ function Testimonials() {
                                             }, void 0, true, {
                                                 fileName: "[project]/components/Testimonials.tsx",
                                                 lineNumber: 17,
-                                                columnNumber: 819
+                                                columnNumber: 825
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/Testimonials.tsx",
                                         lineNumber: 17,
-                                        columnNumber: 401
+                                        columnNumber: 407
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         "data-w-id": "8fd2592f-5bc3-a189-6bf0-8f74a93cf56b",
@@ -4011,7 +4014,7 @@ function Testimonials() {
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/Testimonials.tsx",
                                                                         lineNumber: 18,
-                                                                        columnNumber: 1213
+                                                                        columnNumber: 1211
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("source", {
                                                                         src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933%2F6940f88b77c2c8e68e551e4c_video_webm.webm",
@@ -4019,13 +4022,13 @@ function Testimonials() {
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/Testimonials.tsx",
                                                                         lineNumber: 18,
-                                                                        columnNumber: 1351
+                                                                        columnNumber: 1349
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                 lineNumber: 18,
-                                                                columnNumber: 930
+                                                                columnNumber: 928
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                 className: "play-btn-box",
@@ -4052,7 +4055,7 @@ function Testimonials() {
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                                 lineNumber: 18,
-                                                                                columnNumber: 1539
+                                                                                columnNumber: 1537
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
                                                                                 "data-wf-bgvideo-fallback-img": "true",
@@ -4067,7 +4070,7 @@ function Testimonials() {
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/components/Testimonials.tsx",
                                                                         lineNumber: 18,
-                                                                        columnNumber: 1529
+                                                                        columnNumber: 1527
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                         "aria-live": "polite",
@@ -4123,13 +4126,13 @@ function Testimonials() {
                                                             }, void 0, true, {
                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                 lineNumber: 18,
-                                                                columnNumber: 1499
+                                                                columnNumber: 1497
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/Testimonials.tsx",
                                                         lineNumber: 18,
-                                                        columnNumber: 440
+                                                        columnNumber: 438
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                         className: "testimonial-title",
@@ -4143,7 +4146,7 @@ function Testimonials() {
                                             }, void 0, true, {
                                                 fileName: "[project]/components/Testimonials.tsx",
                                                 lineNumber: 18,
-                                                columnNumber: 403
+                                                columnNumber: 401
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 className: "testimonial-bottom-box",
@@ -4178,7 +4181,7 @@ function Testimonials() {
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                 className: "testimonial-author-name",
-                                                                children: "- Michael brooks"
+                                                                children: "- Sahil Debbarma"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                 lineNumber: 32,
@@ -4200,13 +4203,13 @@ function Testimonials() {
                                     }, void 0, true, {
                                         fileName: "[project]/components/Testimonials.tsx",
                                         lineNumber: 18,
-                                        columnNumber: 314
+                                        columnNumber: 312
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/Testimonials.tsx",
                                 lineNumber: 17,
-                                columnNumber: 305
+                                columnNumber: 311
                             }, this)
                         ]
                     }, void 0, true, {
@@ -4426,7 +4429,7 @@ function Testimonials() {
                                                                 children: [
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("blockquote", {
                                                                         className: "textimonial-quote",
-                                                                        children: "A Therapy gave me the strength to process my grief with compassion instead of fear.I’ve learned that healing doesn’t mean forgetting — it means remembering with peace.”"
+                                                                        children: "A counselling gave me the strength to process my grief with compassion instead of fear.I’ve learned that healing doesn’t mean forgetting — it means remembering with peace.”"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/Testimonials.tsx",
                                                                         lineNumber: 46,
@@ -4434,11 +4437,11 @@ function Testimonials() {
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                         className: "testimonial-author-name",
-                                                                        children: "-  Juliana D."
+                                                                        children: "-  Sourav Namasutra"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/Testimonials.tsx",
                                                                         lineNumber: 46,
-                                                                        columnNumber: 295
+                                                                        columnNumber: 299
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
@@ -4479,21 +4482,21 @@ function Testimonials() {
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                 lineNumber: 46,
-                                                                columnNumber: 504
+                                                                columnNumber: 514
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                                 className: "testimonial-title",
-                                                                children: "Couples therapy"
+                                                                children: "Couples counselling"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                 lineNumber: 46,
-                                                                columnNumber: 719
+                                                                columnNumber: 729
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/Testimonials.tsx",
                                                         lineNumber: 46,
-                                                        columnNumber: 458
+                                                        columnNumber: 468
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         className: "testimonial-bottom-box",
@@ -4508,12 +4511,12 @@ function Testimonials() {
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/components/Testimonials.tsx",
                                                                     lineNumber: 46,
-                                                                    columnNumber: 851
+                                                                    columnNumber: 865
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                 lineNumber: 46,
-                                                                columnNumber: 819
+                                                                columnNumber: 833
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                 className: "textimonial-quote-box",
@@ -4528,7 +4531,10 @@ function Testimonials() {
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                         className: "testimonial-author-name",
-                                                                        children: "-  Marvin & Rhea"
+                                                                        style: {
+                                                                            whiteSpace: "nowrap"
+                                                                        },
+                                                                        children: "-  Chayanika Saha & Tanmoy Das"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/Testimonials.tsx",
                                                                         lineNumber: 47,
@@ -4544,18 +4550,18 @@ function Testimonials() {
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/Testimonials.tsx",
                                                         lineNumber: 46,
-                                                        columnNumber: 779
+                                                        columnNumber: 793
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/Testimonials.tsx",
                                                 lineNumber: 46,
-                                                columnNumber: 422
+                                                columnNumber: 432
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/components/Testimonials.tsx",
                                             lineNumber: 46,
-                                            columnNumber: 379
+                                            columnNumber: 389
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "testimonial-slide w-slide",
@@ -4573,21 +4579,21 @@ function Testimonials() {
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                 lineNumber: 47,
-                                                                columnNumber: 444
+                                                                columnNumber: 491
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                                 className: "testimonial-title",
-                                                                children: "Self-Esteem therapy"
+                                                                children: "Self-Esteem counselling"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                 lineNumber: 47,
-                                                                columnNumber: 659
+                                                                columnNumber: 706
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/Testimonials.tsx",
                                                         lineNumber: 47,
-                                                        columnNumber: 396
+                                                        columnNumber: 443
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         className: "testimonial-bottom-box",
@@ -4602,12 +4608,12 @@ function Testimonials() {
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/components/Testimonials.tsx",
                                                                     lineNumber: 47,
-                                                                    columnNumber: 795
+                                                                    columnNumber: 846
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                 lineNumber: 47,
-                                                                columnNumber: 763
+                                                                columnNumber: 814
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                 className: "textimonial-quote-box",
@@ -4622,7 +4628,7 @@ function Testimonials() {
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                         className: "testimonial-author-name",
-                                                                        children: "-  Mr. Smith L"
+                                                                        children: "-  Aditya Srivastava"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/Testimonials.tsx",
                                                                         lineNumber: 48,
@@ -4638,18 +4644,18 @@ function Testimonials() {
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/Testimonials.tsx",
                                                         lineNumber: 47,
-                                                        columnNumber: 723
+                                                        columnNumber: 774
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/Testimonials.tsx",
                                                 lineNumber: 47,
-                                                columnNumber: 360
+                                                columnNumber: 407
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/components/Testimonials.tsx",
                                             lineNumber: 47,
-                                            columnNumber: 317
+                                            columnNumber: 364
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "testimonial-slide w-slide",
@@ -4685,7 +4691,7 @@ function Testimonials() {
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                                 lineNumber: 48,
-                                                                                columnNumber: 1194
+                                                                                columnNumber: 1200
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("source", {
                                                                                 src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933%2F6940f88b77c2c8e68e551e4c_video_webm.webm",
@@ -4693,13 +4699,13 @@ function Testimonials() {
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                                 lineNumber: 48,
-                                                                                columnNumber: 1332
+                                                                                columnNumber: 1338
                                                                             }, this)
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/components/Testimonials.tsx",
                                                                         lineNumber: 48,
-                                                                        columnNumber: 911
+                                                                        columnNumber: 917
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                         className: "play-btn-box",
@@ -4726,7 +4732,7 @@ function Testimonials() {
                                                                                     }, void 0, false, {
                                                                                         fileName: "[project]/components/Testimonials.tsx",
                                                                                         lineNumber: 48,
-                                                                                        columnNumber: 1520
+                                                                                        columnNumber: 1526
                                                                                     }, this),
                                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
                                                                                         "data-wf-bgvideo-fallback-img": "true",
@@ -4741,7 +4747,7 @@ function Testimonials() {
                                                                             }, void 0, true, {
                                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                                 lineNumber: 48,
-                                                                                columnNumber: 1510
+                                                                                columnNumber: 1516
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                                 "aria-live": "polite",
@@ -4797,13 +4803,13 @@ function Testimonials() {
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/components/Testimonials.tsx",
                                                                         lineNumber: 48,
-                                                                        columnNumber: 1480
+                                                                        columnNumber: 1486
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/components/Testimonials.tsx",
                                                                 lineNumber: 48,
-                                                                columnNumber: 421
+                                                                columnNumber: 427
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                                                 className: "testimonial-title",
@@ -4817,7 +4823,7 @@ function Testimonials() {
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/Testimonials.tsx",
                                                         lineNumber: 48,
-                                                        columnNumber: 384
+                                                        columnNumber: 390
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         className: "testimonial-bottom-box",
@@ -4852,7 +4858,7 @@ function Testimonials() {
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                         className: "testimonial-author-name",
-                                                                        children: "- Michael brooks"
+                                                                        children: "- Sahil Debbarma"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/Testimonials.tsx",
                                                                         lineNumber: 62,
@@ -4874,12 +4880,12 @@ function Testimonials() {
                                             }, void 0, true, {
                                                 fileName: "[project]/components/Testimonials.tsx",
                                                 lineNumber: 48,
-                                                columnNumber: 348
+                                                columnNumber: 354
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/components/Testimonials.tsx",
                                             lineNumber: 48,
-                                            columnNumber: 305
+                                            columnNumber: 311
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "testimonial-slide w-slide",
@@ -4947,7 +4953,7 @@ function Testimonials() {
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                                         className: "testimonial-author-name",
-                                                                        children: "-  Daniel ortiz"
+                                                                        children: "-  Atul Anand"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/components/Testimonials.tsx",
                                                                         lineNumber: 63,
@@ -4989,12 +4995,12 @@ function Testimonials() {
                                     }, void 0, false, {
                                         fileName: "[project]/components/Testimonials.tsx",
                                         lineNumber: 63,
-                                        columnNumber: 374
+                                        columnNumber: 372
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/components/Testimonials.tsx",
                                     lineNumber: 63,
-                                    columnNumber: 326
+                                    columnNumber: 324
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     className: "arrow-none w-slider-arrow-right",
@@ -5003,19 +5009,19 @@ function Testimonials() {
                                     }, void 0, false, {
                                         fileName: "[project]/components/Testimonials.tsx",
                                         lineNumber: 63,
-                                        columnNumber: 471
+                                        columnNumber: 469
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/components/Testimonials.tsx",
                                     lineNumber: 63,
-                                    columnNumber: 422
+                                    columnNumber: 420
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     className: "slide-nav w-slider-nav w-round w-num"
                                 }, void 0, false, {
                                     fileName: "[project]/components/Testimonials.tsx",
                                     lineNumber: 63,
-                                    columnNumber: 520
+                                    columnNumber: 518
                                 }, this)
                             ]
                         }, void 0, true, {
@@ -5091,7 +5097,7 @@ function CTA() {
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "subtitle",
-                                            children: "50K+ Customers"
+                                            children: "3K Customers"
                                         }, void 0, false, {
                                             fileName: "[project]/components/CTA.tsx",
                                             lineNumber: 2,
@@ -5115,34 +5121,34 @@ function CTA() {
                                             }, void 0, false, {
                                                 fileName: "[project]/components/CTA.tsx",
                                                 lineNumber: 2,
-                                                columnNumber: 157
+                                                columnNumber: 155
                                             }, this),
                                             "journey toward"
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/CTA.tsx",
                                         lineNumber: 2,
-                                        columnNumber: 114
+                                        columnNumber: 112
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/components/CTA.tsx",
                                     lineNumber: 2,
-                                    columnNumber: 79
+                                    columnNumber: 77
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     className: "section-desc-box",
                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                         className: "cta-desc",
-                                        children: "Proin in malesuada nibh. Aenean libero magna scelerisqu amet  itutied fermentum ac ligula. Donec amet libero"
+                                        children: "Take the first step towards a healthier, more balanced life with our compassionate counseling professionals guiding you every step of the way."
                                     }, void 0, false, {
                                         fileName: "[project]/components/CTA.tsx",
                                         lineNumber: 2,
-                                        columnNumber: 266
+                                        columnNumber: 264
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/components/CTA.tsx",
                                     lineNumber: 2,
-                                    columnNumber: 232
+                                    columnNumber: 230
                                 }, this)
                             ]
                         }, void 0, true, {
@@ -5164,30 +5170,30 @@ function CTA() {
                                         }, void 0, false, {
                                             fileName: "[project]/components/CTA.tsx",
                                             lineNumber: 2,
-                                            columnNumber: 533
+                                            columnNumber: 565
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "button-overlay"
                                         }, void 0, false, {
                                             fileName: "[project]/components/CTA.tsx",
                                             lineNumber: 2,
-                                            columnNumber: 584
+                                            columnNumber: 616
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/CTA.tsx",
                                     lineNumber: 2,
-                                    columnNumber: 473
+                                    columnNumber: 505
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/components/CTA.tsx",
                                 lineNumber: 2,
-                                columnNumber: 443
+                                columnNumber: 475
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/components/CTA.tsx",
                             lineNumber: 2,
-                            columnNumber: 414
+                            columnNumber: 446
                         }, this)
                     ]
                 }, void 0, true, {
@@ -5226,1043 +5232,539 @@ function Blog() {
         className: "blog-section section-padding",
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: "w-layout-blockcontainer container w-container",
-            children: [
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "blog-section-wrap",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "left-title-block",
-                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "section-title-box",
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                    className: "section-title",
-                                    children: [
-                                        "Stories of the ",
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                            className: "title-span",
-                                            children: "hope and healing"
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Blog.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 304
-                                        }, this),
-                                        " trusted by clients"
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/components/Blog.tsx",
-                                    lineNumber: 1,
-                                    columnNumber: 259
-                                }, this)
-                            }, void 0, false, {
-                                fileName: "[project]/components/Blog.tsx",
-                                lineNumber: 1,
-                                columnNumber: 224
-                            }, this)
-                        }, void 0, false, {
-                            fileName: "[project]/components/Blog.tsx",
-                            lineNumber: 1,
-                            columnNumber: 190
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "blog-content-block",
-                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                "data-delay": "4000",
-                                "data-animation": "slide",
-                                className: "blog-slider w-slider",
-                                "data-autoplay": "true",
-                                "data-easing": "ease",
-                                "data-hide-arrows": "false",
-                                "data-disable-swipe": "false",
-                                "data-autoplay-limit": "0",
-                                "data-nav-spacing": "3",
-                                "data-duration": "500",
-                                "data-infinite": "true",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "blog-section-wrap",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "left-title-block",
+                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: "section-title-box",
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+                                className: "section-title",
                                 children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "blog-mask w-slider-mask",
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "blog-slide w-slide",
-                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "blog-item",
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "w-dyn-list",
-                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            role: "list",
-                                                            className: "w-dyn-items",
-                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                role: "listitem",
-                                                                className: "w-dyn-item",
-                                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                    href: "/blogs/building-healthier-relationships-through-therapy",
-                                                                    className: "blog-item-block w-inline-block",
-                                                                    children: [
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "blog-image-box",
-                                                                            children: [
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                                                    src: "https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffabf990667c2747c80fc_blog-1.avif",
-                                                                                    loading: "lazy",
-                                                                                    alt: "Blog img",
-                                                                                    sizes: "(max-width: 767px) 100vw, (max-width: 991px) 726.625px, 939.15625px",
-                                                                                    srcSet: "https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffabf990667c2747c80fc_blog-1-p-500.avif 500w, https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffabf990667c2747c80fc_blog-1.avif 740w",
-                                                                                    className: "blog-image"
-                                                                                }, void 0, false, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 1043
-                                                                                }, this),
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                    className: "blog-category",
-                                                                                    children: "Relationships"
-                                                                                }, void 0, false, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 1501
-                                                                                }, this),
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                    className: "image-hover-overlay"
-                                                                                }, void 0, false, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 1551
-                                                                                }, this)
-                                                                            ]
-                                                                        }, void 0, true, {
-                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 1011
-                                                                        }, this),
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "blog-content-box",
-                                                                            children: [
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                    className: "blog-post",
-                                                                                    children: [
-                                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                            className: "blog-date",
-                                                                                            children: "April 21, 2025"
-                                                                                        }, void 0, false, {
-                                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                                            lineNumber: 1,
-                                                                                            columnNumber: 1661
-                                                                                        }, this),
-                                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                            children: "-"
-                                                                                        }, void 0, false, {
-                                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                                            lineNumber: 1,
-                                                                                            columnNumber: 1708
-                                                                                        }, this),
-                                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                            className: "blog-author",
-                                                                                            children: "Anna collins, Relationship counselor"
-                                                                                        }, void 0, false, {
-                                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                                            lineNumber: 1,
-                                                                                            columnNumber: 1720
-                                                                                        }, this)
-                                                                                    ]
-                                                                                }, void 0, true, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 1634
-                                                                                }, this),
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                    className: "blog-title-box",
-                                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                                                                        className: "blog-title",
-                                                                                        children: "Building healthier relationships through therapy"
-                                                                                    }, void 0, false, {
-                                                                                        fileName: "[project]/components/Blog.tsx",
-                                                                                        lineNumber: 1,
-                                                                                        columnNumber: 1829
-                                                                                    }, this)
-                                                                                }, void 0, false, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 1797
-                                                                                }, this)
-                                                                            ]
-                                                                        }, void 0, true, {
-                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 1600
-                                                                        }, this)
-                                                                    ]
-                                                                }, void 0, true, {
-                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                    lineNumber: 1,
-                                                                    columnNumber: 902
-                                                                }, this)
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/components/Blog.tsx",
-                                                                lineNumber: 1,
-                                                                columnNumber: 858
-                                                            }, this)
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/components/Blog.tsx",
-                                                            lineNumber: 1,
-                                                            columnNumber: 817
-                                                        }, this)
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/components/Blog.tsx",
-                                                        lineNumber: 1,
-                                                        columnNumber: 789
-                                                    }, this)
-                                                }, void 0, false, {
-                                                    fileName: "[project]/components/Blog.tsx",
-                                                    lineNumber: 1,
-                                                    columnNumber: 762
-                                                }, this)
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 726
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "blog-slide w-slide",
-                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "blog-item",
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "w-dyn-list",
-                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            role: "list",
-                                                            className: "w-dyn-items",
-                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                role: "listitem",
-                                                                className: "w-dyn-item",
-                                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                    href: "/blogs/the-power-of-self-compassion-in-healing",
-                                                                    className: "blog-item-block w-inline-block",
-                                                                    children: [
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "blog-image-box",
-                                                                            children: [
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                                                    src: "https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffada95d7febaa32bd887_blog-2.avif",
-                                                                                    loading: "lazy",
-                                                                                    alt: "Blog img",
-                                                                                    sizes: "(max-width: 767px) 100vw, (max-width: 991px) 726.625px, 939.15625px",
-                                                                                    srcSet: "https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffada95d7febaa32bd887_blog-2-p-500.avif 500w, https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffada95d7febaa32bd887_blog-2.avif 740w",
-                                                                                    className: "blog-image"
-                                                                                }, void 0, false, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 2263
-                                                                                }, this),
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                    className: "blog-category",
-                                                                                    children: "Personal growth"
-                                                                                }, void 0, false, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 2721
-                                                                                }, this),
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                    className: "image-hover-overlay"
-                                                                                }, void 0, false, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 2773
-                                                                                }, this)
-                                                                            ]
-                                                                        }, void 0, true, {
-                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 2231
-                                                                        }, this),
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "blog-content-box",
-                                                                            children: [
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                    className: "blog-post",
-                                                                                    children: [
-                                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                            className: "blog-date",
-                                                                                            children: "June 11, 2025"
-                                                                                        }, void 0, false, {
-                                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                                            lineNumber: 1,
-                                                                                            columnNumber: 2883
-                                                                                        }, this),
-                                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                            children: "-"
-                                                                                        }, void 0, false, {
-                                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                                            lineNumber: 1,
-                                                                                            columnNumber: 2929
-                                                                                        }, this),
-                                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                            className: "blog-author",
-                                                                                            children: "Sarah mitchell, Personal therapist"
-                                                                                        }, void 0, false, {
-                                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                                            lineNumber: 1,
-                                                                                            columnNumber: 2941
-                                                                                        }, this)
-                                                                                    ]
-                                                                                }, void 0, true, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 2856
-                                                                                }, this),
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                    className: "blog-title-box",
-                                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                                                                        className: "blog-title",
-                                                                                        children: "The power of self-compassion in healing"
-                                                                                    }, void 0, false, {
-                                                                                        fileName: "[project]/components/Blog.tsx",
-                                                                                        lineNumber: 1,
-                                                                                        columnNumber: 3048
-                                                                                    }, this)
-                                                                                }, void 0, false, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 3016
-                                                                                }, this)
-                                                                            ]
-                                                                        }, void 0, true, {
-                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 2822
-                                                                        }, this)
-                                                                    ]
-                                                                }, void 0, true, {
-                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                    lineNumber: 1,
-                                                                    columnNumber: 2131
-                                                                }, this)
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/components/Blog.tsx",
-                                                                lineNumber: 1,
-                                                                columnNumber: 2087
-                                                            }, this)
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/components/Blog.tsx",
-                                                            lineNumber: 1,
-                                                            columnNumber: 2046
-                                                        }, this)
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/components/Blog.tsx",
-                                                        lineNumber: 1,
-                                                        columnNumber: 2018
-                                                    }, this)
-                                                }, void 0, false, {
-                                                    fileName: "[project]/components/Blog.tsx",
-                                                    lineNumber: 1,
-                                                    columnNumber: 1991
-                                                }, this)
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 1955
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "blog-slide w-slide",
-                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "blog-item",
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "w-dyn-list",
-                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            role: "list",
-                                                            className: "w-dyn-items",
-                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                role: "listitem",
-                                                                className: "w-dyn-item",
-                                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                    href: "/blogs/work-stress-5-ways-to-avoid-burnout",
-                                                                    className: "blog-item-block w-inline-block",
-                                                                    children: [
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "blog-image-box",
-                                                                            children: [
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                                                    src: "https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffaf0f57da550fe9beae9_blog-3.avif",
-                                                                                    loading: "lazy",
-                                                                                    alt: "Blog img",
-                                                                                    sizes: "(max-width: 767px) 100vw, (max-width: 991px) 726.625px, 939.15625px",
-                                                                                    srcSet: "https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffaf0f57da550fe9beae9_blog-3-p-500.avif 500w, https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffaf0f57da550fe9beae9_blog-3.avif 740w",
-                                                                                    className: "blog-image"
-                                                                                }, void 0, false, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 3469
-                                                                                }, this),
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                    className: "blog-category",
-                                                                                    children: "Stress management"
-                                                                                }, void 0, false, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 3927
-                                                                                }, this),
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                    className: "image-hover-overlay"
-                                                                                }, void 0, false, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 3981
-                                                                                }, this)
-                                                                            ]
-                                                                        }, void 0, true, {
-                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 3437
-                                                                        }, this),
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "blog-content-box",
-                                                                            children: [
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                    className: "blog-post",
-                                                                                    children: [
-                                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                            className: "blog-date",
-                                                                                            children: "October 4, 2023"
-                                                                                        }, void 0, false, {
-                                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                                            lineNumber: 1,
-                                                                                            columnNumber: 4091
-                                                                                        }, this),
-                                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                            children: "-"
-                                                                                        }, void 0, false, {
-                                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                                            lineNumber: 1,
-                                                                                            columnNumber: 4139
-                                                                                        }, this),
-                                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                            className: "blog-author",
-                                                                                            children: "Dr. James holloway, Michael brown"
-                                                                                        }, void 0, false, {
-                                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                                            lineNumber: 1,
-                                                                                            columnNumber: 4151
-                                                                                        }, this)
-                                                                                    ]
-                                                                                }, void 0, true, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 4064
-                                                                                }, this),
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                    className: "blog-title-box",
-                                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                                                                        className: "blog-title",
-                                                                                        children: "Work stress: 5 ways to avoid burnout"
-                                                                                    }, void 0, false, {
-                                                                                        fileName: "[project]/components/Blog.tsx",
-                                                                                        lineNumber: 1,
-                                                                                        columnNumber: 4257
-                                                                                    }, this)
-                                                                                }, void 0, false, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 4225
-                                                                                }, this)
-                                                                            ]
-                                                                        }, void 0, true, {
-                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 4030
-                                                                        }, this)
-                                                                    ]
-                                                                }, void 0, true, {
-                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                    lineNumber: 1,
-                                                                    columnNumber: 3341
-                                                                }, this)
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/components/Blog.tsx",
-                                                                lineNumber: 1,
-                                                                columnNumber: 3297
-                                                            }, this)
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/components/Blog.tsx",
-                                                            lineNumber: 1,
-                                                            columnNumber: 3256
-                                                        }, this)
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/components/Blog.tsx",
-                                                        lineNumber: 1,
-                                                        columnNumber: 3228
-                                                    }, this)
-                                                }, void 0, false, {
-                                                    fileName: "[project]/components/Blog.tsx",
-                                                    lineNumber: 1,
-                                                    columnNumber: 3201
-                                                }, this)
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 3165
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "blog-slide w-slide",
-                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "blog-item",
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "w-dyn-list",
-                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            role: "list",
-                                                            className: "w-dyn-items",
-                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                role: "listitem",
-                                                                className: "w-dyn-item",
-                                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                    href: "/blogs/overcoming-negative-thought-behavioral-patterns",
-                                                                    className: "blog-item-block w-inline-block",
-                                                                    children: [
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "blog-image-box",
-                                                                            children: [
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                                                    src: "https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffb098320d3203f926838_blog-4.avif",
-                                                                                    loading: "lazy",
-                                                                                    alt: "Blog img",
-                                                                                    sizes: "(max-width: 767px) 100vw, (max-width: 991px) 726.625px, 939.15625px",
-                                                                                    srcSet: "https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffb098320d3203f926838_blog-4-p-500.avif 500w, https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffb098320d3203f926838_blog-4.avif 740w",
-                                                                                    className: "blog-image"
-                                                                                }, void 0, false, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 4687
-                                                                                }, this),
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                    className: "blog-category",
-                                                                                    children: "Cognitive therapy"
-                                                                                }, void 0, false, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 5145
-                                                                                }, this),
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                    className: "image-hover-overlay"
-                                                                                }, void 0, false, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 5199
-                                                                                }, this)
-                                                                            ]
-                                                                        }, void 0, true, {
-                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 4655
-                                                                        }, this),
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "blog-content-box",
-                                                                            children: [
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                    className: "blog-post",
-                                                                                    children: [
-                                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                            className: "blog-date",
-                                                                                            children: "October 3, 2023"
-                                                                                        }, void 0, false, {
-                                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                                            lineNumber: 1,
-                                                                                            columnNumber: 5309
-                                                                                        }, this),
-                                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                            children: "-"
-                                                                                        }, void 0, false, {
-                                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                                            lineNumber: 1,
-                                                                                            columnNumber: 5357
-                                                                                        }, this),
-                                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                            className: "blog-author",
-                                                                                            children: "Dr. Daniel price, Emily johnson"
-                                                                                        }, void 0, false, {
-                                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                                            lineNumber: 1,
-                                                                                            columnNumber: 5369
-                                                                                        }, this)
-                                                                                    ]
-                                                                                }, void 0, true, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 5282
-                                                                                }, this),
-                                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                                    className: "blog-title-box",
-                                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                                                                        className: "blog-title",
-                                                                                        children: "Overcoming negative thought behavioral patterns"
-                                                                                    }, void 0, false, {
-                                                                                        fileName: "[project]/components/Blog.tsx",
-                                                                                        lineNumber: 1,
-                                                                                        columnNumber: 5473
-                                                                                    }, this)
-                                                                                }, void 0, false, {
-                                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                                    lineNumber: 1,
-                                                                                    columnNumber: 5441
-                                                                                }, this)
-                                                                            ]
-                                                                        }, void 0, true, {
-                                                                            fileName: "[project]/components/Blog.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 5248
-                                                                        }, this)
-                                                                    ]
-                                                                }, void 0, true, {
-                                                                    fileName: "[project]/components/Blog.tsx",
-                                                                    lineNumber: 1,
-                                                                    columnNumber: 4547
-                                                                }, this)
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/components/Blog.tsx",
-                                                                lineNumber: 1,
-                                                                columnNumber: 4503
-                                                            }, this)
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/components/Blog.tsx",
-                                                            lineNumber: 1,
-                                                            columnNumber: 4462
-                                                        }, this)
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/components/Blog.tsx",
-                                                        lineNumber: 1,
-                                                        columnNumber: 4434
-                                                    }, this)
-                                                }, void 0, false, {
-                                                    fileName: "[project]/components/Blog.tsx",
-                                                    lineNumber: 1,
-                                                    columnNumber: 4407
-                                                }, this)
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 4371
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/components/Blog.tsx",
-                                        lineNumber: 1,
-                                        columnNumber: 685
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "arrow-none w-slider-arrow-left",
-                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "w-icon-slider-left"
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Blog.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 5652
-                                        }, this)
+                                    "Stories of the ",
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        className: "title-span",
+                                        children: "hope and healing"
                                     }, void 0, false, {
                                         fileName: "[project]/components/Blog.tsx",
                                         lineNumber: 1,
-                                        columnNumber: 5604
+                                        columnNumber: 304
                                     }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "arrow-none w-slider-arrow-right",
-                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "w-icon-slider-right"
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Blog.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 5749
-                                        }, this)
-                                    }, void 0, false, {
-                                        fileName: "[project]/components/Blog.tsx",
-                                        lineNumber: 1,
-                                        columnNumber: 5700
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "slide-nav w-slider-nav w-round w-num"
-                                    }, void 0, false, {
-                                        fileName: "[project]/components/Blog.tsx",
-                                        lineNumber: 1,
-                                        columnNumber: 5798
-                                    }, this)
+                                    " trusted by clients"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/Blog.tsx",
                                 lineNumber: 1,
-                                columnNumber: 428
+                                columnNumber: 259
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/components/Blog.tsx",
                             lineNumber: 1,
-                            columnNumber: 392
+                            columnNumber: 224
                         }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/components/Blog.tsx",
-                    lineNumber: 1,
-                    columnNumber: 155
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "client-content-block",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "client-title-box",
-                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                className: "client-title",
-                                children: "Supporting mental health professionals"
-                            }, void 0, false, {
-                                fileName: "[project]/components/Blog.tsx",
-                                lineNumber: 1,
-                                columnNumber: 5948
-                            }, this)
-                        }, void 0, false, {
-                            fileName: "[project]/components/Blog.tsx",
-                            lineNumber: 1,
-                            columnNumber: 5914
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "marquee-wrapper",
+                    }, void 0, false, {
+                        fileName: "[project]/components/Blog.tsx",
+                        lineNumber: 1,
+                        columnNumber: 190
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "blog-content-block",
+                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            "data-delay": "4000",
+                            "data-animation": "slide",
+                            className: "blog-slider w-slider",
+                            "data-autoplay": "true",
+                            "data-easing": "ease",
+                            "data-hide-arrows": "false",
+                            "data-disable-swipe": "false",
+                            "data-autoplay-limit": "0",
+                            "data-nav-spacing": "3",
+                            "data-duration": "500",
+                            "data-infinite": "true",
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "marquee-block",
+                                    className: "blog-mask w-slider-mask",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3dd_837dff677f998f45f777ffb49ab61732_client-1.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
+                                            className: "blog-slide w-slide",
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                className: "blog-item",
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: "w-dyn-list",
+                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        role: "list",
+                                                        className: "w-dyn-items",
+                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            role: "listitem",
+                                                            className: "w-dyn-item",
+                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                href: "/blogs/building-healthier-relationships-through-counselling",
+                                                                className: "blog-item-block w-inline-block",
+                                                                children: [
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "blog-image-box",
+                                                                        children: [
+                                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                                                                src: "https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffabf990667c2747c80fc_blog-1.avif",
+                                                                                loading: "lazy",
+                                                                                alt: "Blog img",
+                                                                                sizes: "(max-width: 767px) 100vw, (max-width: 991px) 726.625px, 939.15625px",
+                                                                                srcSet: "https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffabf990667c2747c80fc_blog-1-p-500.avif 500w, https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffabf990667c2747c80fc_blog-1.avif 740w",
+                                                                                className: "blog-image"
+                                                                            }, void 0, false, {
+                                                                                fileName: "[project]/components/Blog.tsx",
+                                                                                lineNumber: 1,
+                                                                                columnNumber: 1047
+                                                                            }, this),
+                                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                                className: "blog-category",
+                                                                                children: "Relationships"
+                                                                            }, void 0, false, {
+                                                                                fileName: "[project]/components/Blog.tsx",
+                                                                                lineNumber: 1,
+                                                                                columnNumber: 1505
+                                                                            }, this),
+                                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                                className: "image-hover-overlay"
+                                                                            }, void 0, false, {
+                                                                                fileName: "[project]/components/Blog.tsx",
+                                                                                lineNumber: 1,
+                                                                                columnNumber: 1555
+                                                                            }, this)
+                                                                        ]
+                                                                    }, void 0, true, {
+                                                                        fileName: "[project]/components/Blog.tsx",
+                                                                        lineNumber: 1,
+                                                                        columnNumber: 1015
+                                                                    }, this),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "blog-content-box",
+                                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                            className: "blog-title-box",
+                                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                                                                className: "blog-title",
+                                                                                children: "Building healthier relationships through counselling"
+                                                                            }, void 0, false, {
+                                                                                fileName: "[project]/components/Blog.tsx",
+                                                                                lineNumber: 1,
+                                                                                columnNumber: 1670
+                                                                            }, this)
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/components/Blog.tsx",
+                                                                            lineNumber: 1,
+                                                                            columnNumber: 1638
+                                                                        }, this)
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/components/Blog.tsx",
+                                                                        lineNumber: 1,
+                                                                        columnNumber: 1604
+                                                                    }, this)
+                                                                ]
+                                                            }, void 0, true, {
+                                                                fileName: "[project]/components/Blog.tsx",
+                                                                lineNumber: 1,
+                                                                columnNumber: 902
+                                                            }, this)
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/components/Blog.tsx",
+                                                            lineNumber: 1,
+                                                            columnNumber: 858
+                                                        }, this)
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/Blog.tsx",
+                                                        lineNumber: 1,
+                                                        columnNumber: 817
+                                                    }, this)
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/Blog.tsx",
+                                                    lineNumber: 1,
+                                                    columnNumber: 789
+                                                }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Blog.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 6119
+                                                columnNumber: 762
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/components/Blog.tsx",
                                             lineNumber: 1,
-                                            columnNumber: 6090
+                                            columnNumber: 726
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3e0_a9efc2f4f7e8fd2926e54ecef1bc10ed_client-2.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
+                                            className: "blog-slide w-slide",
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                className: "blog-item",
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: "w-dyn-list",
+                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        role: "list",
+                                                        className: "w-dyn-items",
+                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            role: "listitem",
+                                                            className: "w-dyn-item",
+                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                href: "/blogs/the-power-of-self-compassion-in-healing",
+                                                                className: "blog-item-block w-inline-block",
+                                                                children: [
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "blog-image-box",
+                                                                        children: [
+                                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                                                                src: "https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffada95d7febaa32bd887_blog-2.avif",
+                                                                                loading: "lazy",
+                                                                                alt: "Blog img",
+                                                                                sizes: "(max-width: 767px) 100vw, (max-width: 991px) 726.625px, 939.15625px",
+                                                                                srcSet: "https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffada95d7febaa32bd887_blog-2-p-500.avif 500w, https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffada95d7febaa32bd887_blog-2.avif 740w",
+                                                                                className: "blog-image"
+                                                                            }, void 0, false, {
+                                                                                fileName: "[project]/components/Blog.tsx",
+                                                                                lineNumber: 1,
+                                                                                columnNumber: 2108
+                                                                            }, this),
+                                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                                className: "blog-category",
+                                                                                children: "Personal growth"
+                                                                            }, void 0, false, {
+                                                                                fileName: "[project]/components/Blog.tsx",
+                                                                                lineNumber: 1,
+                                                                                columnNumber: 2566
+                                                                            }, this),
+                                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                                className: "image-hover-overlay"
+                                                                            }, void 0, false, {
+                                                                                fileName: "[project]/components/Blog.tsx",
+                                                                                lineNumber: 1,
+                                                                                columnNumber: 2618
+                                                                            }, this)
+                                                                        ]
+                                                                    }, void 0, true, {
+                                                                        fileName: "[project]/components/Blog.tsx",
+                                                                        lineNumber: 1,
+                                                                        columnNumber: 2076
+                                                                    }, this),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "blog-content-box",
+                                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                            className: "blog-title-box",
+                                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                                                                className: "blog-title",
+                                                                                children: "The power of self-compassion in healing"
+                                                                            }, void 0, false, {
+                                                                                fileName: "[project]/components/Blog.tsx",
+                                                                                lineNumber: 1,
+                                                                                columnNumber: 2733
+                                                                            }, this)
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/components/Blog.tsx",
+                                                                            lineNumber: 1,
+                                                                            columnNumber: 2701
+                                                                        }, this)
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/components/Blog.tsx",
+                                                                        lineNumber: 1,
+                                                                        columnNumber: 2667
+                                                                    }, this)
+                                                                ]
+                                                            }, void 0, true, {
+                                                                fileName: "[project]/components/Blog.tsx",
+                                                                lineNumber: 1,
+                                                                columnNumber: 1976
+                                                            }, this)
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/components/Blog.tsx",
+                                                            lineNumber: 1,
+                                                            columnNumber: 1932
+                                                        }, this)
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/Blog.tsx",
+                                                        lineNumber: 1,
+                                                        columnNumber: 1891
+                                                    }, this)
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/Blog.tsx",
+                                                    lineNumber: 1,
+                                                    columnNumber: 1863
+                                                }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Blog.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 6356
+                                                columnNumber: 1836
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/components/Blog.tsx",
                                             lineNumber: 1,
-                                            columnNumber: 6327
+                                            columnNumber: 1800
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3de_4b6e1a6ca4b2db8e48321812d860031c_client-3.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
+                                            className: "blog-slide w-slide",
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                className: "blog-item",
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: "w-dyn-list",
+                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        role: "list",
+                                                        className: "w-dyn-items",
+                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            role: "listitem",
+                                                            className: "w-dyn-item",
+                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                href: "/blogs/work-stress-5-ways-to-avoid-burnout",
+                                                                className: "blog-item-block w-inline-block",
+                                                                children: [
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "blog-image-box",
+                                                                        children: [
+                                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                                                                src: "https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffaf0f57da550fe9beae9_blog-3.avif",
+                                                                                loading: "lazy",
+                                                                                alt: "Blog img",
+                                                                                sizes: "(max-width: 767px) 100vw, (max-width: 991px) 726.625px, 939.15625px",
+                                                                                srcSet: "https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffaf0f57da550fe9beae9_blog-3-p-500.avif 500w, https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffaf0f57da550fe9beae9_blog-3.avif 740w",
+                                                                                className: "blog-image"
+                                                                            }, void 0, false, {
+                                                                                fileName: "[project]/components/Blog.tsx",
+                                                                                lineNumber: 1,
+                                                                                columnNumber: 3154
+                                                                            }, this),
+                                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                                className: "blog-category",
+                                                                                children: "Stress management"
+                                                                            }, void 0, false, {
+                                                                                fileName: "[project]/components/Blog.tsx",
+                                                                                lineNumber: 1,
+                                                                                columnNumber: 3612
+                                                                            }, this),
+                                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                                className: "image-hover-overlay"
+                                                                            }, void 0, false, {
+                                                                                fileName: "[project]/components/Blog.tsx",
+                                                                                lineNumber: 1,
+                                                                                columnNumber: 3666
+                                                                            }, this)
+                                                                        ]
+                                                                    }, void 0, true, {
+                                                                        fileName: "[project]/components/Blog.tsx",
+                                                                        lineNumber: 1,
+                                                                        columnNumber: 3122
+                                                                    }, this),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "blog-content-box",
+                                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                            className: "blog-title-box",
+                                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                                                                className: "blog-title",
+                                                                                children: "Work stress: 5 ways to avoid burnout"
+                                                                            }, void 0, false, {
+                                                                                fileName: "[project]/components/Blog.tsx",
+                                                                                lineNumber: 1,
+                                                                                columnNumber: 3781
+                                                                            }, this)
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/components/Blog.tsx",
+                                                                            lineNumber: 1,
+                                                                            columnNumber: 3749
+                                                                        }, this)
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/components/Blog.tsx",
+                                                                        lineNumber: 1,
+                                                                        columnNumber: 3715
+                                                                    }, this)
+                                                                ]
+                                                            }, void 0, true, {
+                                                                fileName: "[project]/components/Blog.tsx",
+                                                                lineNumber: 1,
+                                                                columnNumber: 3026
+                                                            }, this)
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/components/Blog.tsx",
+                                                            lineNumber: 1,
+                                                            columnNumber: 2982
+                                                        }, this)
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/Blog.tsx",
+                                                        lineNumber: 1,
+                                                        columnNumber: 2941
+                                                    }, this)
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/Blog.tsx",
+                                                    lineNumber: 1,
+                                                    columnNumber: 2913
+                                                }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Blog.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 6593
+                                                columnNumber: 2886
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/components/Blog.tsx",
                                             lineNumber: 1,
-                                            columnNumber: 6564
+                                            columnNumber: 2850
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3df_e7b0de474b2273b4db5896efba5a372a_client-4.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
+                                            className: "blog-slide w-slide",
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                className: "blog-item",
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: "w-dyn-list",
+                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        role: "list",
+                                                        className: "w-dyn-items",
+                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            role: "listitem",
+                                                            className: "w-dyn-item",
+                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                href: "/blogs/overcoming-negative-thought-behavioral-patterns",
+                                                                className: "blog-item-block w-inline-block",
+                                                                children: [
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "blog-image-box",
+                                                                        children: [
+                                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                                                                src: "https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffb098320d3203f926838_blog-4.avif",
+                                                                                loading: "lazy",
+                                                                                alt: "Blog img",
+                                                                                sizes: "(max-width: 767px) 100vw, (max-width: 991px) 726.625px, 939.15625px",
+                                                                                srcSet: "https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffb098320d3203f926838_blog-4-p-500.avif 500w, https://cdn.prod.website-files.com/691ef7d84ba136d62796d74d/693ffb098320d3203f926838_blog-4.avif 740w",
+                                                                                className: "blog-image"
+                                                                            }, void 0, false, {
+                                                                                fileName: "[project]/components/Blog.tsx",
+                                                                                lineNumber: 1,
+                                                                                columnNumber: 4211
+                                                                            }, this),
+                                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                                className: "blog-category",
+                                                                                children: "Cognitive counselling"
+                                                                            }, void 0, false, {
+                                                                                fileName: "[project]/components/Blog.tsx",
+                                                                                lineNumber: 1,
+                                                                                columnNumber: 4669
+                                                                            }, this),
+                                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                                className: "image-hover-overlay"
+                                                                            }, void 0, false, {
+                                                                                fileName: "[project]/components/Blog.tsx",
+                                                                                lineNumber: 1,
+                                                                                columnNumber: 4727
+                                                                            }, this)
+                                                                        ]
+                                                                    }, void 0, true, {
+                                                                        fileName: "[project]/components/Blog.tsx",
+                                                                        lineNumber: 1,
+                                                                        columnNumber: 4179
+                                                                    }, this),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "blog-content-box",
+                                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                            className: "blog-title-box",
+                                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                                                                className: "blog-title",
+                                                                                children: "Overcoming negative thought behavioral patterns"
+                                                                            }, void 0, false, {
+                                                                                fileName: "[project]/components/Blog.tsx",
+                                                                                lineNumber: 1,
+                                                                                columnNumber: 4842
+                                                                            }, this)
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/components/Blog.tsx",
+                                                                            lineNumber: 1,
+                                                                            columnNumber: 4810
+                                                                        }, this)
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/components/Blog.tsx",
+                                                                        lineNumber: 1,
+                                                                        columnNumber: 4776
+                                                                    }, this)
+                                                                ]
+                                                            }, void 0, true, {
+                                                                fileName: "[project]/components/Blog.tsx",
+                                                                lineNumber: 1,
+                                                                columnNumber: 4071
+                                                            }, this)
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/components/Blog.tsx",
+                                                            lineNumber: 1,
+                                                            columnNumber: 4027
+                                                        }, this)
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/Blog.tsx",
+                                                        lineNumber: 1,
+                                                        columnNumber: 3986
+                                                    }, this)
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/Blog.tsx",
+                                                    lineNumber: 1,
+                                                    columnNumber: 3958
+                                                }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/components/Blog.tsx",
                                                 lineNumber: 1,
-                                                columnNumber: 6830
+                                                columnNumber: 3931
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/components/Blog.tsx",
                                             lineNumber: 1,
-                                            columnNumber: 6801
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3e2_ef069162eb8c981b4cc43a21ebda53f8_client-5.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 7067
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Blog.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 7038
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3e1_2c1d4e03f9fed0b1aad4e88dc5d1118a_client-6.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 7304
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Blog.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 7275
+                                            columnNumber: 3895
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/Blog.tsx",
                                     lineNumber: 1,
-                                    columnNumber: 6059
+                                    columnNumber: 685
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "marquee-block",
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3dd_837dff677f998f45f777ffb49ab61732_client-1.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 7578
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Blog.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 7549
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3e0_a9efc2f4f7e8fd2926e54ecef1bc10ed_client-2.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 7815
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Blog.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 7786
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3de_4b6e1a6ca4b2db8e48321812d860031c_client-3.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 8052
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Blog.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 8023
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3df_e7b0de474b2273b4db5896efba5a372a_client-4.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 8289
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Blog.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 8260
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3e2_ef069162eb8c981b4cc43a21ebda53f8_client-5.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 8526
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Blog.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 8497
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3e1_2c1d4e03f9fed0b1aad4e88dc5d1118a_client-6.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 8763
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Blog.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 8734
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
+                                    className: "arrow-none w-slider-arrow-left",
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "w-icon-slider-left"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/Blog.tsx",
+                                        lineNumber: 1,
+                                        columnNumber: 5021
+                                    }, this)
+                                }, void 0, false, {
                                     fileName: "[project]/components/Blog.tsx",
                                     lineNumber: 1,
-                                    columnNumber: 7518
+                                    columnNumber: 4973
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "marquee-block",
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3dd_837dff677f998f45f777ffb49ab61732_client-1.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 9037
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Blog.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 9008
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3e0_a9efc2f4f7e8fd2926e54ecef1bc10ed_client-2.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 9274
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Blog.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 9245
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3de_4b6e1a6ca4b2db8e48321812d860031c_client-3.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 9511
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Blog.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 9482
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3df_e7b0de474b2273b4db5896efba5a372a_client-4.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 9748
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Blog.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 9719
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3e2_ef069162eb8c981b4cc43a21ebda53f8_client-5.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 9985
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Blog.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 9956
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "client-item",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                loading: "lazy",
-                                                src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/694bcc65d4ef2c02a7f2c3e1_2c1d4e03f9fed0b1aad4e88dc5d1118a_client-6.svg",
-                                                alt: "Client Image",
-                                                className: "client-image"
-                                            }, void 0, false, {
-                                                fileName: "[project]/components/Blog.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 10222
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Blog.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 10193
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
+                                    className: "arrow-none w-slider-arrow-right",
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "w-icon-slider-right"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/Blog.tsx",
+                                        lineNumber: 1,
+                                        columnNumber: 5118
+                                    }, this)
+                                }, void 0, false, {
                                     fileName: "[project]/components/Blog.tsx",
                                     lineNumber: 1,
-                                    columnNumber: 8977
+                                    columnNumber: 5069
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: "slide-nav w-slider-nav w-round w-num"
+                                }, void 0, false, {
+                                    fileName: "[project]/components/Blog.tsx",
+                                    lineNumber: 1,
+                                    columnNumber: 5167
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/Blog.tsx",
                             lineNumber: 1,
-                            columnNumber: 6026
+                            columnNumber: 428
                         }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/components/Blog.tsx",
-                    lineNumber: 1,
-                    columnNumber: 5876
-                }, this)
-            ]
-        }, void 0, true, {
+                    }, void 0, false, {
+                        fileName: "[project]/components/Blog.tsx",
+                        lineNumber: 1,
+                        columnNumber: 392
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/Blog.tsx",
+                lineNumber: 1,
+                columnNumber: 155
+            }, this)
+        }, void 0, false, {
             fileName: "[project]/components/Blog.tsx",
             lineNumber: 1,
             columnNumber: 92
@@ -6291,804 +5793,552 @@ function Footer() {
             className: "w-layout-blockcontainer container-fluid w-container",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "footer-section-wrap",
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "subscribe-form-block",
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "section-title-bg-color bg-none",
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "center-title-block",
-                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "section-title-box",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                                className: "section-title",
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "footer-wrap",
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: "footer-container",
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: "top-footer",
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "footer-top-grid",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                id: "w-node-_92b2ca44-8f45-c631-4206-1c95e41e3c02-e41e3be7",
+                                                className: "footer-content-block",
                                                 children: [
-                                                    "Subscribe for psychology-based ",
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        className: "title-span",
-                                                        children: "self-improvement guides"
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        className: "logo-box",
+                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                            href: "/",
+                                                            "aria-current": "page",
+                                                            className: "logo-block w-inline-block w--current",
+                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                                                src: "/talkcarelogo.svg",
+                                                                loading: "lazy",
+                                                                alt: "talkcarelogo",
+                                                                className: "logo width"
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/components/Footer.tsx",
+                                                                lineNumber: 23,
+                                                                columnNumber: 25
+                                                            }, this)
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/components/Footer.tsx",
+                                                            lineNumber: 18,
+                                                            columnNumber: 23
+                                                        }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/Footer.tsx",
-                                                        lineNumber: 1,
-                                                        columnNumber: 445
+                                                        lineNumber: 17,
+                                                        columnNumber: 21
                                                     }, this),
-                                                    " & expert insights",
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        className: "footer-text-box",
+                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "text-block",
+                                                            children: "Our team of certified psychologists is committed improving mental wellness through evidence based care & meaningful conversations."
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/components/Footer.tsx",
+                                                            lineNumber: 32,
+                                                            columnNumber: 23
+                                                        }, this)
+                                                    }, void 0, false, {
                                                         fileName: "[project]/components/Footer.tsx",
-                                                        lineNumber: 1,
-                                                        columnNumber: 526
+                                                        lineNumber: 31,
+                                                        columnNumber: 21
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        className: "footer-btn-box",
+                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "button-block",
+                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                href: "/contact",
+                                                                className: "button medium w-inline-block",
+                                                                children: [
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "button-text",
+                                                                        children: "Book a session"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/components/Footer.tsx",
+                                                                        lineNumber: 44,
+                                                                        columnNumber: 27
+                                                                    }, this),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "button-overlay"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/components/Footer.tsx",
+                                                                        lineNumber: 45,
+                                                                        columnNumber: 27
+                                                                    }, this)
+                                                                ]
+                                                            }, void 0, true, {
+                                                                fileName: "[project]/components/Footer.tsx",
+                                                                lineNumber: 40,
+                                                                columnNumber: 25
+                                                            }, this)
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/components/Footer.tsx",
+                                                            lineNumber: 39,
+                                                            columnNumber: 23
+                                                        }, this)
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/Footer.tsx",
+                                                        lineNumber: 38,
+                                                        columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/Footer.tsx",
-                                                lineNumber: 1,
-                                                columnNumber: 384
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/components/Footer.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 349
-                                        }, this)
-                                    }, void 0, false, {
-                                        fileName: "[project]/components/Footer.tsx",
-                                        lineNumber: 1,
-                                        columnNumber: 313
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "footer-form-box",
-                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "subscribe-form-box w-form",
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
-                                                    id: "email-form",
-                                                    name: "email-form",
-                                                    "data-name": "Email Form",
-                                                    method: "get",
-                                                    className: "subscribe-form",
-                                                    "data-wf-page-id": "691dbb33dcbaff7bc4d82a63",
-                                                    "data-wf-element-id": "92b2ca44-8f45-c631-4206-1c95e41e3bf5",
-                                                    "data-turnstile-sitekey": "0x4AAAAAAAQTptj2So4dx43e",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                                            className: "subscribe-form-field w-input",
-                                                            maxLength: 256,
-                                                            name: "email",
-                                                            "data-name": "Email",
-                                                            placeholder: "Your email ",
-                                                            type: "email",
-                                                            id: "email",
-                                                            required: true
+                                                lineNumber: 13,
+                                                columnNumber: 19
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                className: "footer-nav-block",
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        className: "footer-nav-title",
+                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "nav-title",
+                                                            children: "Explore"
                                                         }, void 0, false, {
                                                             fileName: "[project]/components/Footer.tsx",
-                                                            lineNumber: 1,
-                                                            columnNumber: 878
-                                                        }, this),
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                                            type: "submit",
-                                                            "data-wait": "Please wait...",
-                                                            className: "submit-button w-button",
-                                                            value: "Send message"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/components/Footer.tsx",
-                                                            lineNumber: 1,
-                                                            columnNumber: 1033
+                                                            lineNumber: 52,
+                                                            columnNumber: 23
                                                         }, this)
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/components/Footer.tsx",
-                                                    lineNumber: 1,
-                                                    columnNumber: 624
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "success-message w-form-done",
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "success-message-text",
-                                                        children: "Thank you! Your submission has been received!"
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/Footer.tsx",
-                                                        lineNumber: 1,
-                                                        columnNumber: 1190
-                                                    }, this)
-                                                }, void 0, false, {
-                                                    fileName: "[project]/components/Footer.tsx",
-                                                    lineNumber: 1,
-                                                    columnNumber: 1145
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "error-message w-form-fail",
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "error-message-text",
-                                                        children: "Oops! Something went wrong while submitting the form."
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/components/Footer.tsx",
-                                                        lineNumber: 1,
-                                                        columnNumber: 1328
-                                                    }, this)
-                                                }, void 0, false, {
-                                                    fileName: "[project]/components/Footer.tsx",
-                                                    lineNumber: 1,
-                                                    columnNumber: 1285
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/components/Footer.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 581
-                                        }, this)
-                                    }, void 0, false, {
-                                        fileName: "[project]/components/Footer.tsx",
-                                        lineNumber: 1,
-                                        columnNumber: 548
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/components/Footer.tsx",
-                                lineNumber: 1,
-                                columnNumber: 265
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "subscribe-bg-color"
-                            }, void 0, false, {
-                                fileName: "[project]/components/Footer.tsx",
-                                lineNumber: 1,
-                                columnNumber: 1447
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/components/Footer.tsx",
-                        lineNumber: 1,
-                        columnNumber: 227
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "footer-wrap",
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "footer-container",
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "top-footer",
-                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "footer-top-grid",
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    id: "w-node-_92b2ca44-8f45-c631-4206-1c95e41e3c02-e41e3be7",
-                                                    className: "footer-content-block",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "logo-box",
-                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                href: "/",
-                                                                "aria-current": "page",
-                                                                className: "logo-block w-inline-block w--current",
-                                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                                    src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/691eb74237fc50a9995fa6e9_e090fa747fa586e1d8c451b05bb08e5c_logo.svg",
-                                                                    loading: "lazy",
-                                                                    alt: "Logo light",
-                                                                    className: "logo width"
-                                                                }, void 0, false, {
-                                                                    fileName: "[project]/components/Footer.tsx",
-                                                                    lineNumber: 1,
-                                                                    columnNumber: 1823
-                                                                }, this)
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/components/Footer.tsx",
-                                                                lineNumber: 1,
-                                                                columnNumber: 1742
-                                                            }, this)
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/components/Footer.tsx",
-                                                            lineNumber: 1,
-                                                            columnNumber: 1716
-                                                        }, this),
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "footer-text-box",
-                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: "text-block",
-                                                                children: "Our team of certified psychologists is committed improving mental wellness through evidence based care & meaningful conversations."
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/components/Footer.tsx",
-                                                                lineNumber: 1,
-                                                                columnNumber: 2060
-                                                            }, this)
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/components/Footer.tsx",
-                                                            lineNumber: 1,
-                                                            columnNumber: 2027
-                                                        }, this),
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "footer-btn-box",
-                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: "button-block",
-                                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                    href: "/contact",
-                                                                    className: "button medium w-inline-block",
-                                                                    children: [
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "button-text",
-                                                                            children: "Book a session"
-                                                                        }, void 0, false, {
-                                                                            fileName: "[project]/components/Footer.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 2356
-                                                                        }, this),
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "button-overlay"
-                                                                        }, void 0, false, {
-                                                                            fileName: "[project]/components/Footer.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 2405
-                                                                        }, this)
-                                                                    ]
-                                                                }, void 0, true, {
-                                                                    fileName: "[project]/components/Footer.tsx",
-                                                                    lineNumber: 1,
-                                                                    columnNumber: 2296
-                                                                }, this)
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/components/Footer.tsx",
-                                                                lineNumber: 1,
-                                                                columnNumber: 2266
-                                                            }, this)
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/components/Footer.tsx",
-                                                            lineNumber: 1,
-                                                            columnNumber: 2234
-                                                        }, this)
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/components/Footer.tsx",
-                                                    lineNumber: 1,
-                                                    columnNumber: 1619
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "footer-nav-block",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "footer-nav-title",
-                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: "nav-title",
-                                                                children: "Explore"
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/components/Footer.tsx",
-                                                                lineNumber: 1,
-                                                                columnNumber: 2533
-                                                            }, this)
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/components/Footer.tsx",
-                                                            lineNumber: 1,
-                                                            columnNumber: 2499
-                                                        }, this),
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "footer-nav-wrap",
-                                                            children: [
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: "footer-nav-box",
-                                                                    children: [
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "footer-nav-item",
-                                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                                href: "/",
-                                                                                "aria-current": "page",
-                                                                                className: "footer-nav-link w--current",
-                                                                                children: "Home 01"
-                                                                            }, void 0, false, {
-                                                                                fileName: "[project]/components/Footer.tsx",
-                                                                                lineNumber: 1,
-                                                                                columnNumber: 2677
-                                                                            }, this)
-                                                                        }, void 0, false, {
-                                                                            fileName: "[project]/components/Footer.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 2644
-                                                                        }, this),
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "footer-nav-item",
-                                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                                href: "/about",
-                                                                                className: "footer-nav-link",
-                                                                                children: "About us"
-                                                                            }, void 0, false, {
-                                                                                fileName: "[project]/components/Footer.tsx",
-                                                                                lineNumber: 1,
-                                                                                columnNumber: 2798
-                                                                            }, this)
-                                                                        }, void 0, false, {
-                                                                            fileName: "[project]/components/Footer.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 2765
-                                                                        }, this),
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "footer-nav-item",
-                                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                                href: "/services",
-                                                                                className: "footer-nav-link",
-                                                                                children: "Services"
-                                                                            }, void 0, false, {
-                                                                                fileName: "[project]/components/Footer.tsx",
-                                                                                lineNumber: 1,
-                                                                                columnNumber: 2894
-                                                                            }, this)
-                                                                        }, void 0, false, {
-                                                                            fileName: "[project]/components/Footer.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 2861
-                                                                        }, this),
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "footer-nav-item",
-                                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                                href: "/blog",
-                                                                                className: "footer-nav-link",
-                                                                                children: "Our blog"
-                                                                            }, void 0, false, {
-                                                                                fileName: "[project]/components/Footer.tsx",
-                                                                                lineNumber: 1,
-                                                                                columnNumber: 2993
-                                                                            }, this)
-                                                                        }, void 0, false, {
-                                                                            fileName: "[project]/components/Footer.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 2960
-                                                                        }, this),
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "footer-nav-item",
-                                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                                href: "/case-studies",
-                                                                                className: "footer-nav-link",
-                                                                                children: "Case studies"
-                                                                            }, void 0, false, {
-                                                                                fileName: "[project]/components/Footer.tsx",
-                                                                                lineNumber: 1,
-                                                                                columnNumber: 3088
-                                                                            }, this)
-                                                                        }, void 0, false, {
-                                                                            fileName: "[project]/components/Footer.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 3055
-                                                                        }, this)
-                                                                    ]
-                                                                }, void 0, true, {
-                                                                    fileName: "[project]/components/Footer.tsx",
-                                                                    lineNumber: 1,
-                                                                    columnNumber: 2612
-                                                                }, this),
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: "footer-nav-box",
-                                                                    children: [
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "footer-nav-item",
-                                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                                href: "/home-2",
-                                                                                className: "footer-nav-link",
-                                                                                children: "Home 02"
-                                                                            }, void 0, false, {
-                                                                                fileName: "[project]/components/Footer.tsx",
-                                                                                lineNumber: 1,
-                                                                                columnNumber: 3233
-                                                                            }, this)
-                                                                        }, void 0, false, {
-                                                                            fileName: "[project]/components/Footer.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 3200
-                                                                        }, this),
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "footer-nav-item",
-                                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                                href: "/team",
-                                                                                className: "footer-nav-link",
-                                                                                children: "Our team"
-                                                                            }, void 0, false, {
-                                                                                fileName: "[project]/components/Footer.tsx",
-                                                                                lineNumber: 1,
-                                                                                columnNumber: 3329
-                                                                            }, this)
-                                                                        }, void 0, false, {
-                                                                            fileName: "[project]/components/Footer.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 3296
-                                                                        }, this),
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "footer-nav-item",
-                                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                                href: "/faq",
-                                                                                className: "footer-nav-link",
-                                                                                children: "Faq"
-                                                                            }, void 0, false, {
-                                                                                fileName: "[project]/components/Footer.tsx",
-                                                                                lineNumber: 1,
-                                                                                columnNumber: 3424
-                                                                            }, this)
-                                                                        }, void 0, false, {
-                                                                            fileName: "[project]/components/Footer.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 3391
-                                                                        }, this),
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "footer-nav-item",
-                                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                                href: "/contact",
-                                                                                className: "footer-nav-link",
-                                                                                children: "Contact us"
-                                                                            }, void 0, false, {
-                                                                                fileName: "[project]/components/Footer.tsx",
-                                                                                lineNumber: 1,
-                                                                                columnNumber: 3513
-                                                                            }, this)
-                                                                        }, void 0, false, {
-                                                                            fileName: "[project]/components/Footer.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 3480
-                                                                        }, this),
-                                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                            className: "footer-nav-item",
-                                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                                href: "/info-pages/instruction",
-                                                                                className: "footer-nav-link",
-                                                                                children: "Instruction"
-                                                                            }, void 0, false, {
-                                                                                fileName: "[project]/components/Footer.tsx",
-                                                                                lineNumber: 1,
-                                                                                columnNumber: 3613
-                                                                            }, this)
-                                                                        }, void 0, false, {
-                                                                            fileName: "[project]/components/Footer.tsx",
-                                                                            lineNumber: 1,
-                                                                            columnNumber: 3580
-                                                                        }, this)
-                                                                    ]
-                                                                }, void 0, true, {
-                                                                    fileName: "[project]/components/Footer.tsx",
-                                                                    lineNumber: 1,
-                                                                    columnNumber: 3168
-                                                                }, this)
-                                                            ]
-                                                        }, void 0, true, {
-                                                            fileName: "[project]/components/Footer.tsx",
-                                                            lineNumber: 1,
-                                                            columnNumber: 2579
-                                                        }, this)
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/components/Footer.tsx",
-                                                    lineNumber: 1,
-                                                    columnNumber: 2465
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    id: "w-node-_92b2ca44-8f45-c631-4206-1c95e41e3c2f-e41e3be7",
-                                                    className: "footer-nav-block",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "footer-nav-title",
-                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: "nav-title",
-                                                                children: "Resources"
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/components/Footer.tsx",
-                                                                lineNumber: 1,
-                                                                columnNumber: 3841
-                                                            }, this)
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/components/Footer.tsx",
-                                                            lineNumber: 1,
-                                                            columnNumber: 3807
-                                                        }, this),
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "footer-nav-box",
-                                                            children: [
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: "footer-nav-item",
-                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                        href: "/info-pages/style-guide",
-                                                                        className: "footer-nav-link",
-                                                                        children: "Style guide"
-                                                                    }, void 0, false, {
-                                                                        fileName: "[project]/components/Footer.tsx",
-                                                                        lineNumber: 1,
-                                                                        columnNumber: 3954
-                                                                    }, this)
-                                                                }, void 0, false, {
-                                                                    fileName: "[project]/components/Footer.tsx",
-                                                                    lineNumber: 1,
-                                                                    columnNumber: 3921
-                                                                }, this),
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: "footer-nav-item",
-                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                        href: "/info-pages/licenses",
-                                                                        className: "footer-nav-link",
-                                                                        children: "Licenses"
-                                                                    }, void 0, false, {
-                                                                        fileName: "[project]/components/Footer.tsx",
-                                                                        lineNumber: 1,
-                                                                        columnNumber: 4070
-                                                                    }, this)
-                                                                }, void 0, false, {
-                                                                    fileName: "[project]/components/Footer.tsx",
-                                                                    lineNumber: 1,
-                                                                    columnNumber: 4037
-                                                                }, this),
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: "footer-nav-item",
-                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                        href: "/info-pages/changelog",
-                                                                        className: "footer-nav-link",
-                                                                        children: "Changelog"
-                                                                    }, void 0, false, {
-                                                                        fileName: "[project]/components/Footer.tsx",
-                                                                        lineNumber: 1,
-                                                                        columnNumber: 4180
-                                                                    }, this)
-                                                                }, void 0, false, {
-                                                                    fileName: "[project]/components/Footer.tsx",
-                                                                    lineNumber: 1,
-                                                                    columnNumber: 4147
-                                                                }, this),
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: "footer-nav-item",
-                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                        href: "/404",
-                                                                        className: "footer-nav-link",
-                                                                        children: "Error 404"
-                                                                    }, void 0, false, {
-                                                                        fileName: "[project]/components/Footer.tsx",
-                                                                        lineNumber: 1,
-                                                                        columnNumber: 4292
-                                                                    }, this)
-                                                                }, void 0, false, {
-                                                                    fileName: "[project]/components/Footer.tsx",
-                                                                    lineNumber: 1,
-                                                                    columnNumber: 4259
-                                                                }, this),
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                    className: "footer-nav-item",
-                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                        href: "/401",
-                                                                        className: "footer-nav-link",
-                                                                        children: "Password"
-                                                                    }, void 0, false, {
-                                                                        fileName: "[project]/components/Footer.tsx",
-                                                                        lineNumber: 1,
-                                                                        columnNumber: 4387
-                                                                    }, this)
-                                                                }, void 0, false, {
-                                                                    fileName: "[project]/components/Footer.tsx",
-                                                                    lineNumber: 1,
-                                                                    columnNumber: 4354
-                                                                }, this)
-                                                            ]
-                                                        }, void 0, true, {
-                                                            fileName: "[project]/components/Footer.tsx",
-                                                            lineNumber: 1,
-                                                            columnNumber: 3889
-                                                        }, this)
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/components/Footer.tsx",
-                                                    lineNumber: 1,
-                                                    columnNumber: 3714
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/components/Footer.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 1586
-                                        }, this)
-                                    }, void 0, false, {
-                                        fileName: "[project]/components/Footer.tsx",
-                                        lineNumber: 1,
-                                        columnNumber: 1558
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "bottom-footer",
-                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "footer-bottom-grid",
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    id: "w-node-_92b2ca44-8f45-c631-4206-1c95e41e3c45-e41e3be7",
-                                                    className: "copyright-box",
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "copyright-text",
+                                                        lineNumber: 51,
+                                                        columnNumber: 21
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        className: "footer-nav-wrap",
                                                         children: [
-                                                            "Copyright ",
-                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                href: "/",
-                                                                "aria-current": "page",
-                                                                className: "copyright-text-link w--current",
-                                                                children: "Mindex"
-                                                            }, void 0, false, {
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                className: "footer-nav-box",
+                                                                children: [
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "footer-nav-item",
+                                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                            href: "/",
+                                                                            "aria-current": "page",
+                                                                            className: "footer-nav-link w--current",
+                                                                            children: "Home 01"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/components/Footer.tsx",
+                                                                            lineNumber: 57,
+                                                                            columnNumber: 27
+                                                                        }, this)
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/components/Footer.tsx",
+                                                                        lineNumber: 56,
+                                                                        columnNumber: 25
+                                                                    }, this),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "footer-nav-item",
+                                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                            href: "/about",
+                                                                            className: "footer-nav-link",
+                                                                            children: "About us"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/components/Footer.tsx",
+                                                                            lineNumber: 66,
+                                                                            columnNumber: 27
+                                                                        }, this)
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/components/Footer.tsx",
+                                                                        lineNumber: 65,
+                                                                        columnNumber: 25
+                                                                    }, this),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "footer-nav-item",
+                                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                            href: "/services",
+                                                                            className: "footer-nav-link",
+                                                                            children: "Services"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/components/Footer.tsx",
+                                                                            lineNumber: 71,
+                                                                            columnNumber: 27
+                                                                        }, this)
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/components/Footer.tsx",
+                                                                        lineNumber: 70,
+                                                                        columnNumber: 25
+                                                                    }, this),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "footer-nav-item",
+                                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                            href: "/blog",
+                                                                            className: "footer-nav-link",
+                                                                            children: "Our blog"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/components/Footer.tsx",
+                                                                            lineNumber: 76,
+                                                                            columnNumber: 27
+                                                                        }, this)
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/components/Footer.tsx",
+                                                                        lineNumber: 75,
+                                                                        columnNumber: 25
+                                                                    }, this),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "footer-nav-item",
+                                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                            href: "/case-studies",
+                                                                            className: "footer-nav-link",
+                                                                            children: "Case studies"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/components/Footer.tsx",
+                                                                            lineNumber: 81,
+                                                                            columnNumber: 27
+                                                                        }, this)
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/components/Footer.tsx",
+                                                                        lineNumber: 80,
+                                                                        columnNumber: 25
+                                                                    }, this)
+                                                                ]
+                                                            }, void 0, true, {
                                                                 fileName: "[project]/components/Footer.tsx",
-                                                                lineNumber: 1,
-                                                                columnNumber: 4671
+                                                                lineNumber: 55,
+                                                                columnNumber: 23
                                                             }, this),
-                                                            " @ 2025"
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                className: "footer-nav-box",
+                                                                style: {
+                                                                    marginLeft: '50px'
+                                                                },
+                                                                children: [
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "footer-nav-item",
+                                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                            href: "/home-2",
+                                                                            className: "footer-nav-link",
+                                                                            children: "Home 02"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/components/Footer.tsx",
+                                                                            lineNumber: 88,
+                                                                            columnNumber: 27
+                                                                        }, this)
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/components/Footer.tsx",
+                                                                        lineNumber: 87,
+                                                                        columnNumber: 25
+                                                                    }, this),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "footer-nav-item",
+                                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                            href: "/team",
+                                                                            className: "footer-nav-link",
+                                                                            children: "Our team"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/components/Footer.tsx",
+                                                                            lineNumber: 93,
+                                                                            columnNumber: 27
+                                                                        }, this)
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/components/Footer.tsx",
+                                                                        lineNumber: 92,
+                                                                        columnNumber: 25
+                                                                    }, this),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "footer-nav-item",
+                                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                            href: "/faq",
+                                                                            className: "footer-nav-link",
+                                                                            children: "Faq"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/components/Footer.tsx",
+                                                                            lineNumber: 98,
+                                                                            columnNumber: 27
+                                                                        }, this)
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/components/Footer.tsx",
+                                                                        lineNumber: 97,
+                                                                        columnNumber: 25
+                                                                    }, this),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "footer-nav-item",
+                                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                            href: "/contact",
+                                                                            className: "footer-nav-link",
+                                                                            children: "Contact us"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/components/Footer.tsx",
+                                                                            lineNumber: 103,
+                                                                            columnNumber: 27
+                                                                        }, this)
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/components/Footer.tsx",
+                                                                        lineNumber: 102,
+                                                                        columnNumber: 25
+                                                                    }, this),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                                        className: "footer-nav-item",
+                                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                            href: "/info-pages/instruction",
+                                                                            className: "footer-nav-link",
+                                                                            children: "Instruction"
+                                                                        }, void 0, false, {
+                                                                            fileName: "[project]/components/Footer.tsx",
+                                                                            lineNumber: 108,
+                                                                            columnNumber: 27
+                                                                        }, this)
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/components/Footer.tsx",
+                                                                        lineNumber: 107,
+                                                                        columnNumber: 25
+                                                                    }, this)
+                                                                ]
+                                                            }, void 0, true, {
+                                                                fileName: "[project]/components/Footer.tsx",
+                                                                lineNumber: 86,
+                                                                columnNumber: 23
+                                                            }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/components/Footer.tsx",
-                                                        lineNumber: 1,
-                                                        columnNumber: 4629
+                                                        lineNumber: 54,
+                                                        columnNumber: 21
                                                     }, this)
-                                                }, void 0, false, {
-                                                    fileName: "[project]/components/Footer.tsx",
-                                                    lineNumber: 1,
-                                                    columnNumber: 4539
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    id: "w-node-_92b2ca44-8f45-c631-4206-1c95e41e3c50-e41e3be7",
-                                                    className: "footer-info-box",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                            href: "tel:+01234569870",
-                                                            className: "footer-info-link contact",
-                                                            children: "+1 (0) 333 20 98 40"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/components/Footer.tsx",
-                                                            lineNumber: 1,
-                                                            columnNumber: 4867
-                                                        }, this),
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                            href: "mailto:info@example.com",
-                                                            className: "footer-info-link",
-                                                            children: "info.business@gmail.com"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/components/Footer.tsx",
-                                                            lineNumber: 1,
-                                                            columnNumber: 4954
-                                                        }, this)
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/components/Footer.tsx",
-                                                    lineNumber: 1,
-                                                    columnNumber: 4775
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    id: "w-node-_92b2ca44-8f45-c631-4206-1c95e41e3c55-e41e3be7",
-                                                    className: "footer-info-box",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "footer-text",
-                                                            children: "Ranchview Dr. Richardson, California 62639"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/components/Footer.tsx",
-                                                            lineNumber: 1,
-                                                            columnNumber: 5142
-                                                        }, this),
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "social-link-box",
-                                                            children: [
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                    href: "https://www.facebook.com/",
-                                                                    target: "_blank",
-                                                                    className: "social-link w-inline-block",
-                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                                        loading: "lazy",
-                                                                        src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/6926eb51c5dba749f95f14d1_facebook.svg",
-                                                                        alt: "Icon",
-                                                                        className: "icon"
-                                                                    }, void 0, false, {
-                                                                        fileName: "[project]/components/Footer.tsx",
-                                                                        lineNumber: 1,
-                                                                        columnNumber: 5343
-                                                                    }, this)
-                                                                }, void 0, false, {
-                                                                    fileName: "[project]/components/Footer.tsx",
-                                                                    lineNumber: 1,
-                                                                    columnNumber: 5252
-                                                                }, this),
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                    href: "https://www.instagram.com/",
-                                                                    target: "_blank",
-                                                                    className: "social-link w-inline-block",
-                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                                        loading: "lazy",
-                                                                        src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/6926eb51896e102938cacc16_instagram.svg",
-                                                                        alt: "Icon",
-                                                                        className: "icon"
-                                                                    }, void 0, false, {
-                                                                        fileName: "[project]/components/Footer.tsx",
-                                                                        lineNumber: 1,
-                                                                        columnNumber: 5592
-                                                                    }, this)
-                                                                }, void 0, false, {
-                                                                    fileName: "[project]/components/Footer.tsx",
-                                                                    lineNumber: 1,
-                                                                    columnNumber: 5500
-                                                                }, this),
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                    href: "https://twitter.com/",
-                                                                    target: "_blank",
-                                                                    className: "social-link w-inline-block",
-                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                                        loading: "lazy",
-                                                                        src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/6926eb513f2ac3e89e70c515_twitter.svg",
-                                                                        alt: "Icon",
-                                                                        className: "icon"
-                                                                    }, void 0, false, {
-                                                                        fileName: "[project]/components/Footer.tsx",
-                                                                        lineNumber: 1,
-                                                                        columnNumber: 5836
-                                                                    }, this)
-                                                                }, void 0, false, {
-                                                                    fileName: "[project]/components/Footer.tsx",
-                                                                    lineNumber: 1,
-                                                                    columnNumber: 5750
-                                                                }, this),
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                                    href: "https://www.linkedin.com/",
-                                                                    target: "_blank",
-                                                                    className: "social-link w-inline-block",
-                                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                                                        loading: "lazy",
-                                                                        src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/6926eb515d3a4ea310324c5a_linkedin.svg",
-                                                                        alt: "Icon",
-                                                                        className: "icon"
-                                                                    }, void 0, false, {
-                                                                        fileName: "[project]/components/Footer.tsx",
-                                                                        lineNumber: 1,
-                                                                        columnNumber: 6083
-                                                                    }, this)
-                                                                }, void 0, false, {
-                                                                    fileName: "[project]/components/Footer.tsx",
-                                                                    lineNumber: 1,
-                                                                    columnNumber: 5992
-                                                                }, this)
-                                                            ]
-                                                        }, void 0, true, {
-                                                            fileName: "[project]/components/Footer.tsx",
-                                                            lineNumber: 1,
-                                                            columnNumber: 5219
-                                                        }, this)
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/components/Footer.tsx",
-                                                    lineNumber: 1,
-                                                    columnNumber: 5050
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/components/Footer.tsx",
-                                            lineNumber: 1,
-                                            columnNumber: 4503
-                                        }, this)
-                                    }, void 0, false, {
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/components/Footer.tsx",
+                                                lineNumber: 50,
+                                                columnNumber: 19
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
                                         fileName: "[project]/components/Footer.tsx",
-                                        lineNumber: 1,
-                                        columnNumber: 4472
+                                        lineNumber: 12,
+                                        columnNumber: 17
                                     }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/components/Footer.tsx",
-                                lineNumber: 1,
-                                columnNumber: 1524
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "footer-bg-color"
-                            }, void 0, false, {
-                                fileName: "[project]/components/Footer.tsx",
-                                lineNumber: 1,
-                                columnNumber: 6270
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/components/Footer.tsx",
-                        lineNumber: 1,
-                        columnNumber: 1495
-                    }, this)
-                ]
-            }, void 0, true, {
+                                }, void 0, false, {
+                                    fileName: "[project]/components/Footer.tsx",
+                                    lineNumber: 11,
+                                    columnNumber: 15
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: "bottom-footer",
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "footer-bottom-grid",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                id: "w-node-_92b2ca44-8f45-c631-4206-1c95e41e3c45-e41e3be7",
+                                                className: "copyright-box",
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: "copyright-text",
+                                                    children: [
+                                                        "Copyright",
+                                                        " ",
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                            href: "/",
+                                                            "aria-current": "page",
+                                                            className: "copyright-text-link w--current",
+                                                            children: "Talkcare"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/components/Footer.tsx",
+                                                            lineNumber: 128,
+                                                            columnNumber: 23
+                                                        }, this),
+                                                        " ",
+                                                        "@ 2026"
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/components/Footer.tsx",
+                                                    lineNumber: 126,
+                                                    columnNumber: 21
+                                                }, this)
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/Footer.tsx",
+                                                lineNumber: 122,
+                                                columnNumber: 19
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                id: "w-node-_92b2ca44-8f45-c631-4206-1c95e41e3c50-e41e3be7",
+                                                className: "footer-info-box",
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                        href: "tel:+918798634773",
+                                                        className: "footer-info-link contact",
+                                                        children: "+918798634773"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/Footer.tsx",
+                                                        lineNumber: 142,
+                                                        columnNumber: 21
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                        href: "mailto:contact@talkcare.in",
+                                                        className: "footer-info-link",
+                                                        children: "contact@talkcare.in"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/Footer.tsx",
+                                                        lineNumber: 148,
+                                                        columnNumber: 21
+                                                    }, this)
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/components/Footer.tsx",
+                                                lineNumber: 138,
+                                                columnNumber: 19
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                id: "w-node-_92b2ca44-8f45-c631-4206-1c95e41e3c55-e41e3be7",
+                                                className: "footer-info-box",
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        className: "footer-text",
+                                                        children: [
+                                                            "Incubated in ICFAI University Tripura ",
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
+                                                                fileName: "[project]/components/Footer.tsx",
+                                                                lineNumber: 160,
+                                                                columnNumber: 61
+                                                            }, this),
+                                                            "Kamalghat, Mohanpur, West Tripura district, near Agartala - 799210"
+                                                        ]
+                                                    }, void 0, true, {
+                                                        fileName: "[project]/components/Footer.tsx",
+                                                        lineNumber: 159,
+                                                        columnNumber: 21
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        className: "social-link-box",
+                                                        children: [
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                href: "https://www.facebook.com/",
+                                                                target: "_blank",
+                                                                className: "social-link w-inline-block",
+                                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                                                    loading: "lazy",
+                                                                    src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/6926eb51c5dba749f95f14d1_facebook.svg",
+                                                                    alt: "Icon",
+                                                                    className: "icon"
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/components/Footer.tsx",
+                                                                    lineNumber: 169,
+                                                                    columnNumber: 25
+                                                                }, this)
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/components/Footer.tsx",
+                                                                lineNumber: 164,
+                                                                columnNumber: 23
+                                                            }, this),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                href: "https://www.instagram.com/",
+                                                                target: "_blank",
+                                                                className: "social-link w-inline-block",
+                                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                                                    loading: "lazy",
+                                                                    src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/6926eb51896e102938cacc16_instagram.svg",
+                                                                    alt: "Icon",
+                                                                    className: "icon"
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/components/Footer.tsx",
+                                                                    lineNumber: 181,
+                                                                    columnNumber: 25
+                                                                }, this)
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/components/Footer.tsx",
+                                                                lineNumber: 176,
+                                                                columnNumber: 23
+                                                            }, this),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                href: "https://twitter.com/",
+                                                                target: "_blank",
+                                                                className: "social-link w-inline-block",
+                                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                                                    loading: "lazy",
+                                                                    src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/6926eb513f2ac3e89e70c515_twitter.svg",
+                                                                    alt: "Icon",
+                                                                    className: "icon"
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/components/Footer.tsx",
+                                                                    lineNumber: 193,
+                                                                    columnNumber: 25
+                                                                }, this)
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/components/Footer.tsx",
+                                                                lineNumber: 188,
+                                                                columnNumber: 23
+                                                            }, this),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                                href: "https://www.linkedin.com/",
+                                                                target: "_blank",
+                                                                className: "social-link w-inline-block",
+                                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                                                                    loading: "lazy",
+                                                                    src: "https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/6926eb515d3a4ea310324c5a_linkedin.svg",
+                                                                    alt: "Icon",
+                                                                    className: "icon"
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/components/Footer.tsx",
+                                                                    lineNumber: 205,
+                                                                    columnNumber: 25
+                                                                }, this)
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/components/Footer.tsx",
+                                                                lineNumber: 200,
+                                                                columnNumber: 23
+                                                            }, this)
+                                                        ]
+                                                    }, void 0, true, {
+                                                        fileName: "[project]/components/Footer.tsx",
+                                                        lineNumber: 163,
+                                                        columnNumber: 21
+                                                    }, this)
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/components/Footer.tsx",
+                                                lineNumber: 155,
+                                                columnNumber: 19
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/components/Footer.tsx",
+                                        lineNumber: 121,
+                                        columnNumber: 17
+                                    }, this)
+                                }, void 0, false, {
+                                    fileName: "[project]/components/Footer.tsx",
+                                    lineNumber: 120,
+                                    columnNumber: 15
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/components/Footer.tsx",
+                            lineNumber: 10,
+                            columnNumber: 13
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: "footer-bg-color"
+                        }, void 0, false, {
+                            fileName: "[project]/components/Footer.tsx",
+                            lineNumber: 217,
+                            columnNumber: 13
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/components/Footer.tsx",
+                    lineNumber: 9,
+                    columnNumber: 11
+                }, this)
+            }, void 0, false, {
                 fileName: "[project]/components/Footer.tsx",
-                lineNumber: 1,
-                columnNumber: 190
+                lineNumber: 8,
+                columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/components/Footer.tsx",
-            lineNumber: 1,
-            columnNumber: 121
+            lineNumber: 7,
+            columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/components/Footer.tsx",
-        lineNumber: 1,
-        columnNumber: 44
+        lineNumber: 3,
+        columnNumber: 5
     }, this);
 }
 }),

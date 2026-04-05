@@ -25,7 +25,7 @@ export default function Navigation() {
                   <div className="nav-submenu-item"><Link href="/services" className="submenu-link w-inline-block"><div className="submenu-dot"></div><div className="submenu-text">Service</div></Link></div>
                   <div className="nav-submenu-item"><Link href="/services/stress-management" className="submenu-link w-inline-block"><div className="submenu-dot"></div><div className="submenu-text">Service details</div></Link></div>
                   <div className="nav-submenu-item"><Link href="/blog" className="submenu-link w-inline-block"><div className="submenu-dot"></div><div className="submenu-text">Blog</div></Link></div>
-                  <div className="nav-submenu-item"><Link href="/blogs/building-healthier-relationships-through-therapy" className="submenu-link w-inline-block"><div className="submenu-dot"></div><div className="submenu-text">Blog details</div></Link></div>
+                  <div className="nav-submenu-item"><Link href="/blogs/building-healthier-relationships-through-counselling" className="submenu-link w-inline-block"><div className="submenu-dot"></div><div className="submenu-text">Blog details</div></Link></div>
                 </div>
                 <div id="w-node-_8215b9b3-03a3-f400-4110-ecaf0d72e673-0d72e637" className="nav-submenu-flex">
                   <div className="nav-submenu-item"><Link href="/faq" className="submenu-link w-inline-block"><div className="submenu-dot"></div><div className="submenu-text">Faq</div></Link></div>
