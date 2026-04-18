@@ -13,3 +13,252 @@ a[href*="webflow.com?utm_campaign=brandjs"] {
     opacity: 0 !important;
     visibility: hidden !important;
 }
+
+html, body {
+  max-width: 100vw;
+  overflow-x: hidden !important;
+}
+
+/* Mobile Responsiveness Fixes */
+@media screen and (max-width: 991px) {
+  /* Targeted navigation override */
+  .navbar.w-nav, .header .navbar, [role="banner"].navbar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    z-index: 9999 !important;
+    background-color: rgba(13, 13, 43, 0.9) !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3) !important;
+    height: auto !important;
+    display: block !important;
+  }
+
+  .logo-wrap {
+    display: flex !important;
+    justify-content: flex-start !important;
+    width: 100% !important;
+    padding: 8px 15px !important;
+  }
+
+  .logo-block.w-nav-brand, .logo-block {
+    max-width: 60px !important;
+    width: 60px !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: block !important;
+  }
+
+  .logo-block img, img.logo {
+    width: 100% !important;
+    max-width: 60px !important;
+    height: auto !important;
+    max-height: 25px !important;
+    object-fit: contain !important;
+  }
+
+  /* ===== HERO SECTION - Force Desktop Look on Mobile ===== */
+  
+  /* Force all parents to be visible and correctly sized */
+  .hero-section,
+  [data-w-id="2b3b6fa2-6b00-592a-6e98-2f521fe9ca4a"] {
+    padding-top: 80px !important;
+    background-color: rgb(36, 19, 65) !important;
+    overflow: visible !important;
+    display: block !important;
+    width: 100% !important;
+    min-height: auto !important;
+  }
+
+  .hero-section-wrap, .hero-section-content, .hero-content, .hero-title-block, .section-title-box {
+    width: 100% !important;
+    display: block !important;
+    text-align: center !important;
+    overflow: visible !important;
+  }
+
+  .big-title, .big-title.white-text {
+    margin: 0 auto !important;
+    font-size: 2.2rem !important;
+    line-height: 1.1 !important;
+    text-align: center !important;
+    width: 90% !important;
+    color: #fff !important;
+  }
+
+  .hero-content-wrap, .container-fluid.padding-zero {
+    padding: 0 !important;
+    width: 100% !important;
+    display: block !important;
+    overflow: visible !important;
+  }
+
+  /* Triple-circle Row - Forced Visibility */
+  div.hero-image-block,
+  html body div.hero-image-block {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+    margin: 40px auto 0 !important;
+    overflow: visible !important;
+  }
+
+  /* Side Images - Same size as video */
+  div.hero-image-box.left, 
+  div.hero-image-box.right, 
+  div.hero-image-box,
+  html body div.hero-image-box {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    width: 42vw;
+    height: 42vw;
+    min-width: 100px;
+    min-height: 100px;
+    flex-shrink: 0 !important;
+    border-radius: 50%;
+    overflow: hidden !important;
+    z-index: 5 !important;
+    border: 3px solid rgba(255,255,255,0.2) !important;
+    background-color: #241341 !important;
+  }
+
+  /* Deep overlap so the circles fit on mobile screen beautifully */
+  div.hero-image-box.left { margin-right: -12vw; }
+  div.hero-image-box.right { margin-left: -12vw; }
+
+  /* Center Video - Allows Webflow scroll animation by not using !important */
+  div.hero-video-box,
+  html body div.hero-video-box {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    width: 42vw;
+    height: 42vw;
+    min-width: 100px;
+    min-height: 100px;
+    flex-shrink: 0 !important;
+    border-radius: 50%;
+    overflow: hidden !important;
+    z-index: 10 !important;
+    border: 3px solid rgba(255,255,255,0.2) !important;
+    margin: 0;
+    box-shadow: 0 0 30px rgba(0,0,0,0.4) !important;
+  }
+
+  /* Ensure video and images fill their circles EXPLICITLY */
+  div.hero-image-box img,
+  div.hero-image-box .hero-image,
+  div.hero-video-box .background-video,
+  div.hero-video-box video,
+  html body div.hero-image-box img,
+  html body div.hero-video-box video {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border-radius: 50% !important;
+  }
+
+  /* Ensure Play Button is distinctly visible on mobile */
+  .play-btn-box,
+  html body .play-btn-box,
+  .play-pause-button,
+  html body .play-pause-button {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    z-index: 50 !important;
+    position: absolute !important;
+  }
+
+  /* ===== ABOUT SECTION ("Understanding compassion...") ===== */
+  
+  .about-section {
+    padding: 60px 20px !important;
+  }
+
+  /* Force the grid to stack vertically on mobile */
+  .about-section-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 40px !important;
+  }
+
+  /* Polish the Typography for Mobile */
+  .left-title-block {
+    text-align: left !important;
+  }
+
+  .about-section .section-title {
+    font-size: 2.2rem !important;  /* Premium sizing */
+    line-height: 1.15 !important;
+    text-align: left !important;
+    margin-bottom: 20px !important;
+  }
+
+  .about-title {
+    font-size: 1.6rem !important; /* Standout subheading */
+    line-height: 1.3 !important;
+    margin-bottom: 20px !important;
+  }
+
+  .section-desc {
+    font-size: 1.05rem !important; /* Readable paragraph */
+    line-height: 1.6 !important;
+    color: #5a5a5a !important;   /* Professional dark gray */
+    margin-bottom: 35px !important;
+    padding-left: 15px !important;
+    border-left: 3px solid rgb(36, 19, 65) !important; /* Deep purple accent */
+    font-style: italic !important; /* Editorial feel */
+  }
+
+  /* Align the "Learn more about us" button beautifully */
+  .about-content-box {
+    padding-right: 0 !important;
+    text-align: left !important;
+    margin-bottom: 10px !important;
+  }
+
+  /* ===== PREMIUM OVERLAPPING ABOUT IMAGES (Mobile) ===== */
+  .about-image-box {
+    border-radius: 20px !important;
+    overflow: hidden !important;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12) !important;
+    position: relative !important;
+  }
+
+  .about-image-box.image1 {
+    width: 88% !important;
+    margin-right: auto !important;
+    z-index: 2 !important;
+    transform: translateY(20px) !important; /* Push down slightly */
+    border: 5px solid #fff !important; /* White border framing */
+  }
+
+  .about-image-box.image2 {
+    width: 80% !important;
+    margin-left: auto !important;
+    margin-top: -50px !important; /* Tucks nicely under/over image1 */
+    z-index: 3 !important;
+    border: 5px solid #fff !important; /* Solid framing */
+  }
+
+  .single-image {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border-radius: 12px !important; /* Internal radius compensating for border */
+  }
+}
+
+
+
