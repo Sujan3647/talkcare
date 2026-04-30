@@ -1,49 +1,61 @@
+"use client";
+
 export default function HeroMedia() {
+  const photos = [
+    { src: "/images/hero_therapist_1777561346543.png", alt: "Counsellor 1", rotate: "-4deg" },
+    { src: "/images/about_image_1_1777561557643.png", alt: "Counsellor 2", rotate: "0deg" },
+    { src: "/images/service_specific_anxiety_1777564958039.png", alt: "Counsellor 3", rotate: "4deg" },
+  ];
+
+  const stats = [
+    { label: "Therapists from over 120 countries worldwide", value: "1.5M+" },
+    { label: "Minutes of online counseling sessions", value: "5.3B" },
+    { label: "Of mental health value delivered through our platform", value: "$2.8B" },
+  ];
+
   return (
-    <div className="hero-section-sticky">
-      <div className="hero-image-block">
-        <div className="hero-image-box left">
-          <img 
-            src="https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/691ebde1dd203cdb3a5365b9_Image-2.png" 
-            loading="lazy" 
-            alt="Hero img" 
-            className="hero-image"
-          />
-        </div>
-        <div className="hero-video-box">
-          <div data-poster-url="https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933%2F6940f88b77c2c8e68e551e4c_video_poster.0000000.jpg" data-video-urls="https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933%2F6940f88b77c2c8e68e551e4c_video_mp4.mp4,https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933%2F6940f88b77c2c8e68e551e4c_video_webm.webm" data-autoplay="true" data-loop="true" data-wf-ignore="true" className="background-video w-background-video w-background-video-atom">
-            <video id="85bdc77c-68d1-69f6-4502-30d4dcbd9848-video" autoPlay loop style={{ backgroundImage: `url('https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933%2F6940f88b77c2c8e68e551e4c_video_poster.0000000.jpg')` }} muted playsInline data-wf-ignore="true" data-object-fit="cover">
-              <source src="https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933%2F6940f88b77c2c8e68e551e4c_video_mp4.mp4" data-wf-ignore="true"/>
-              <source src="https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933%2F6940f88b77c2c8e68e551e4c_video_webm.webm" data-wf-ignore="true"/>
-            </video>
-            <div className="play-btn-box">
-              <noscript>
-                <style dangerouslySetInnerHTML={{ __html: `
-                  [data-wf-bgvideo-fallback-img] { display: none; }
-                  @media (prefers-reduced-motion: reduce) {
-                    [data-wf-bgvideo-fallback-img] { position: absolute; z-index: -100; display: inline-block; height: 100%; width: 100%; object-fit: cover; }
-                  }
-                `}}></style>
-                <img data-wf-bgvideo-fallback-img="true" src="https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933%2F6940f88b77c2c8e68e551e4c_video_poster.0000000.jpg" alt=""/>
-              </noscript>
-              <div aria-live="polite">
-                <button type="button" data-w-bg-video-control="true" aria-controls="85bdc77c-68d1-69f6-4502-30d4dcbd9848-video" className="w-backgroundvideo-backgroundvideoplaypausebutton play-pause-button w-background-video--control">
-                  <span><img src="https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/691ec106b499c4614634fbb7_pause.svg" loading="lazy" alt="Pause video"/></span>
-                  <span hidden><img loading="lazy" alt="Play video" src="https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/691ec106b499c4614634fbb6_play.svg"/></span>
-                </button>
-              </div>
+    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
+
+      {/* 3 Tilted Photos Row */}
+      <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: '24px', padding: '50px 20px 60px', position: 'relative', flexWrap: 'wrap' }}>
+
+        {photos.map((photo, i) => (
+          <div key={i} style={{ position: 'relative' }}>
+            {/* Sparkle decoration between photos */}
+            {i < photos.length - 1 && (
+              <svg 
+                style={{ position: 'absolute', right: '-20px', top: '30%', zIndex: 5, width: '28px', height: '28px' }} 
+                viewBox="0 0 24 24" fill="none"
+              >
+                <path d="M12 2L14 10L22 12L14 14L12 22L10 14L2 12L10 10L12 2Z" fill="#5BC0BE" opacity="0.7" />
+              </svg>
+            )}
+            <div
+              style={{
+                width: 'clamp(200px, 25vw, 300px)',
+                height: 'clamp(250px, 30vw, 360px)',
+                borderRadius: '20px',
+                overflow: 'hidden',
+                transform: `rotate(${photo.rotate})`,
+                transition: 'transform 0.4s ease, box-shadow 0.4s ease',
+                boxShadow: '0 12px 30px rgba(0,0,0,0.08)',
+                cursor: 'pointer',
+              }}
+              onMouseOver={(e) => { e.currentTarget.style.transform = `rotate(0deg) translateY(-10px)`; e.currentTarget.style.boxShadow = '0 20px 40px rgba(0,0,0,0.15)'; }}
+              onMouseOut={(e) => { e.currentTarget.style.transform = `rotate(${photo.rotate})`; e.currentTarget.style.boxShadow = '0 12px 30px rgba(0,0,0,0.08)'; }}
+            >
+              <img
+                src={photo.src}
+                alt={photo.alt}
+                loading="lazy"
+                style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+              />
             </div>
           </div>
-        </div>
-        <div className="hero-image-box right">
-          <img 
-            src="https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/691ebde156ff73afac112b57_Image-3.png" 
-            loading="lazy" 
-            alt="Hero img" 
-            className="hero-image"
-          />
-        </div>
+        ))}
       </div>
+
+
     </div>
   );
 }

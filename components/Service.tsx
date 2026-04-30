@@ -8,6 +8,9 @@ export default function Service() {
         <div className="service-section-wrap">
           <ServiceTitle />
           <ServiceSlider />
+          <div className="service-footnote" style={{ textAlign: 'center', marginTop: '40px', fontSize: '1.1rem', fontStyle: 'italic', color: 'var(--text-muted)' }}>
+            <p>These counselling are provided; every particular heading has their personal consultant.</p>
+          </div>
         </div>
       </div>
     </section>

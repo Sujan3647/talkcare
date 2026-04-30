@@ -72,7 +72,7 @@ export default function RootLayout({ children }) {
         <WebflowInit />
         <Script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js" strategy="beforeInteractive" />
         <Script id="webfont-config" strategy="beforeInteractive">
-          {`WebFont.load({ google: { families: ["Onest:300,regular,500,600,700,800,900","Instrument Serif:regular,italic"] }});`}
+          {`WebFont.load({ google: { families: ["Onest:300,regular,500,600,700,800,900","Instrument Serif:regular,italic","Caveat:400,500,600,700"] }});`}
         </Script>
         <Script id="w-mod-js" strategy="beforeInteractive">
           {`!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);`}

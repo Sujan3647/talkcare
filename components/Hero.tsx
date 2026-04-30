@@ -3,16 +3,13 @@ import HeroMedia from './hero/HeroMedia';
 
 export default function Hero() {
   return (
-    <section data-w-id="2b3b6fa2-6b00-592a-6e98-2f521fe9ca4a" className="hero-section">
-      <div className="w-layout-blockcontainer container w-container">
-        <div className="hero-section-wrap">
-          <HeroTitle />
-        </div>
-      </div>
-      <div className="w-layout-blockcontainer container-fluid padding-zero w-container">
-        <div className="hero-content-wrap">
-          <HeroMedia />
-        </div>
+    <section style={{
+      background: 'linear-gradient(135deg, rgba(253,235,241,0.4) 0%, rgba(255,255,255,1) 40%, rgba(255,248,235,0.4) 100%)',
+      overflow: 'hidden'
+    }}>
+      <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 20px' }}>
+        <HeroTitle />
+        <HeroMedia />
       </div>
     </section>
   );

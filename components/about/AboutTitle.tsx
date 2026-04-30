@@ -3,7 +3,7 @@ export default function AboutTitle() {
     <div className="left-title-block">
       <div className="section-title-box">
         <h2 className="section-title">
-          Understanding compassion and <span className="title-span">guided by empathy</span> every step of the healing way<br/>
+          We listen, we understand, we support — <span style={{ color: '#2C7A7B' }}>always by your side.</span><br/>
         </h2>
       </div>
     </div>

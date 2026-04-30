@@ -4,18 +4,24 @@ import HeaderButtons from './header/HeaderButtons';
 
 export default function Header() {
   return (
-    <section className="header">
-      <div className="header-content-wrap">
-        <div data-animation="default" data-collapse="medium" data-duration="400" data-easing="ease" data-easing2="ease" role="banner" className="navbar w-nav">
-          <div className="container-fluid w-container">
-            <div className="site-navigation">
-              <Logo />
-              <Navigation />
-              <HeaderButtons />
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    <header style={{
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'space-between',
+      padding: '16px 5%',
+      maxWidth: '1400px',
+      margin: '0 auto',
+      width: '100%',
+      position: 'absolute',
+      top: 0,
+      left: 0,
+      right: 0,
+      zIndex: 100,
+      backgroundColor: 'transparent'
+    }}>
+      <Logo />
+      <Navigation />
+      <HeaderButtons />
+    </header>
   );
 }
