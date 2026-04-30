@@ -19,13 +19,9 @@ export default function Footer() {
                         href="/"
                         aria-current="page"
                         className="logo-block w-inline-block w--current"
+                        style={{ textDecoration: 'none', display: 'flex', alignItems: 'center' }}
                       >
-                        <img
-                          src="/talkcarelogo.svg"
-                          loading="lazy"
-                          alt="talkcarelogo"
-                          className="logo width"
-                        />
+                        <span className="logo-text" style={{ fontSize: '1.8rem', fontWeight: 800, color: 'var(--text-main)', letterSpacing: '-0.02em', margin: 0 }}>CareMe</span>
                       </a>
                     </div>
                     <div className="footer-text-box">
@@ -130,7 +126,7 @@ export default function Footer() {
                         aria-current="page"
                         className="copyright-text-link w--current"
                       >
-                        Talkcare
+                        CareMe
                       </a>{" "}
                       @ 2026
                     </div>

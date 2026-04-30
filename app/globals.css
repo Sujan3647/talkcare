@@ -19,6 +19,17 @@ html, body {
   overflow-x: hidden !important;
 }
 
+/* --- PROFESSIONAL COLOR SYSTEM --- */
+:root {
+  --primary-bg: #0F172A; /* Slate 900 - Trust, Calm, Professional */
+  --secondary-bg: #1E293B; /* Slate 800 */
+  --accent-color: #38BDF8; /* Sky 400 - Light, optimistic accent */
+  --accent-color-hover: #0284C7; /* Sky 600 */
+  --text-main: #F8FAFC; /* Slate 50 */
+  --text-muted: #94A3B8; /* Slate 400 */
+  --nav-bg: rgba(15, 23, 42, 0.95);
+}
+
 /* Mobile Responsiveness Fixes */
 @media screen and (max-width: 991px) {
   /* Targeted navigation override */
@@ -28,7 +39,7 @@ html, body {
     left: 0 !important;
     width: 100% !important;
     z-index: 9999 !important;
-    background-color: rgba(13, 13, 43, 0.9) !important;
+    background-color: var(--nav-bg) !important;
     backdrop-filter: blur(10px) !important;
     -webkit-backdrop-filter: blur(10px) !important;
     box-shadow: 0 4px 15px rgba(0,0,0,0.3) !important;
@@ -66,7 +77,7 @@ html, body {
   .hero-section,
   [data-w-id="2b3b6fa2-6b00-592a-6e98-2f521fe9ca4a"] {
     padding-top: 80px !important;
-    background-color: rgb(36, 19, 65) !important;
+    background-color: var(--primary-bg) !important;
     overflow: visible !important;
     display: block !important;
     width: 100% !important;
@@ -86,7 +97,7 @@ html, body {
     line-height: 1.1 !important;
     text-align: center !important;
     width: 90% !important;
-    color: #fff !important;
+    color: var(--text-main) !important;
   }
 
   .hero-content-wrap, .container-fluid.padding-zero {
@@ -125,8 +136,8 @@ html, body {
     border-radius: 50%;
     overflow: hidden !important;
     z-index: 5 !important;
-    border: 3px solid rgba(255,255,255,0.2) !important;
-    background-color: #241341 !important;
+    border: 3px solid rgba(255,255,255,0.1) !important;
+    background-color: var(--secondary-bg) !important;
   }
 
   /* Deep overlap so the circles fit on mobile screen beautifully */
@@ -147,7 +158,7 @@ html, body {
     border-radius: 50%;
     overflow: hidden !important;
     z-index: 10 !important;
-    border: 3px solid rgba(255,255,255,0.2) !important;
+    border: 3px solid rgba(255,255,255,0.1) !important;
     margin: 0;
     box-shadow: 0 0 30px rgba(0,0,0,0.4) !important;
   }
@@ -214,10 +225,10 @@ html, body {
   .section-desc {
     font-size: 1.05rem !important; /* Readable paragraph */
     line-height: 1.6 !important;
-    color: #5a5a5a !important;   /* Professional dark gray */
+    color: var(--text-muted) !important;   /* Professional dark gray */
     margin-bottom: 35px !important;
     padding-left: 15px !important;
-    border-left: 3px solid rgb(36, 19, 65) !important; /* Deep purple accent */
+    border-left: 3px solid var(--accent-color) !important; /* Deep purple accent */
     font-style: italic !important; /* Editorial feel */
   }
 
@@ -241,7 +252,7 @@ html, body {
     margin-right: auto !important;
     z-index: 2 !important;
     transform: translateY(20px) !important; /* Push down slightly */
-    border: 5px solid #fff !important; /* White border framing */
+    border: 5px solid rgba(255,255,255,0.1) !important; /* White border framing */
   }
 
   .about-image-box.image2 {
@@ -249,7 +260,7 @@ html, body {
     margin-left: auto !important;
     margin-top: -50px !important; /* Tucks nicely under/over image1 */
     z-index: 3 !important;
-    border: 5px solid #fff !important; /* Solid framing */
+    border: 5px solid rgba(255,255,255,0.1) !important; /* Solid framing */
   }
 
   .single-image {
@@ -260,5 +271,173 @@ html, body {
   }
 }
 
+/* ==========================================================================
+   GLOBAL PROFESSIONAL STYLING OVERRIDES (Desktop & Mobile)
+   Overrides the default Webflow theme with a sleek, calm mental health aesthetic
+   ========================================================================== */
 
+/* Base overrides */
+body, .body, .page-wrapper {
+  background-color: var(--primary-bg) !important;
+  color: var(--text-main) !important;
+  font-family: 'Inter', 'Onest', sans-serif !important;
+}
 
+/* Sections */
+.section, 
+.hero-section, 
+[data-w-id="2b3b6fa2-6b00-592a-6e98-2f521fe9ca4a"],
+.footer-section,
+.about-section {
+  background-color: var(--primary-bg) !important;
+}
+
+/* Component Backgrounds */
+.service-card, .testimonial-card, .case-study-card, .blog-card {
+  background-color: var(--secondary-bg) !important;
+  border: 1px solid rgba(255,255,255,0.05) !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2) !important;
+  border-radius: 16px !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.service-card:hover, .testimonial-card:hover, .case-study-card:hover, .blog-card:hover {
+  transform: translateY(-5px) !important;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3) !important;
+  border-color: rgba(56, 189, 248, 0.2) !important;
+}
+
+/* Navigation */
+.navbar.w-nav, .header .navbar, [role="banner"].navbar {
+  background-color: var(--nav-bg) !important;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px) !important;
+}
+
+.nav-link, .nav-link.w-nav-link {
+  color: var(--text-main) !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.5px !important;
+  transition: color 0.2s ease !important;
+}
+
+.nav-link:hover, .nav-link.w-nav-link:hover {
+  color: var(--accent-color) !important;
+}
+
+/* Typography Overrides */
+h1, h2, h3, h4, h5, h6, 
+.big-title, .section-title, .heading, .title, 
+.service-title, .blog-title, .footer-title {
+  color: var(--text-main) !important;
+  font-family: 'Onest', sans-serif !important;
+  letter-spacing: -0.02em !important;
+}
+
+.title-span {
+  background: linear-gradient(135deg, var(--accent-color) 0%, #34D399 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+  color: transparent !important;
+  display: inline-block;
+}
+
+.big-title {
+  font-size: clamp(2.5rem, 6vw, 4.8rem) !important;
+  font-weight: 800 !important;
+  line-height: 1.15 !important;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.2) !important;
+}
+
+p, .paragraph, .section-desc, .desc, .service-desc, .blog-desc {
+  color: var(--text-muted) !important;
+  line-height: 1.6 !important;
+}
+
+/* Buttons */
+.button, .primary-button, .w-button, .cta-button, .submit-button {
+  background-color: var(--accent-color) !important;
+  color: #0F172A !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  transition: all 0.3s ease !important;
+  border: none !important;
+  box-shadow: 0 4px 14px rgba(56, 189, 248, 0.25) !important;
+}
+
+.button:hover, .primary-button:hover, .w-button:hover, .cta-button:hover, .submit-button:hover {
+  background-color: var(--accent-color-hover) !important;
+  color: #fff !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 20px rgba(2, 132, 199, 0.4) !important;
+}
+
+/* Outline Buttons */
+.secondary-button, .outline-button {
+  background-color: transparent !important;
+  color: var(--text-main) !important;
+  border: 1px solid rgba(255,255,255,0.2) !important;
+}
+
+.secondary-button:hover, .outline-button:hover {
+  background-color: rgba(255,255,255,0.05) !important;
+  border-color: var(--accent-color) !important;
+  color: var(--accent-color) !important;
+}
+
+/* Specific elements that had hardcoded colors */
+/* Modern Hero Media styling (Pill shapes with hover effects) */
+.hero-image-box, 
+html body div.hero-image-box,
+.hero-video-box,
+html body div.hero-video-box {
+  background-color: var(--secondary-bg) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  border-radius: 40px !important;
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease !important;
+}
+
+div.hero-image-box img,
+div.hero-image-box .hero-image,
+div.hero-video-box .background-video,
+div.hero-video-box video,
+html body div.hero-image-box img,
+html body div.hero-video-box video {
+  border-radius: 40px !important;
+}
+
+.hero-video-box {
+  box-shadow: 0 10px 40px rgba(56, 189, 248, 0.15) !important;
+}
+
+.hero-video-box:hover,
+html body div.hero-video-box:hover {
+  transform: translateY(-10px) scale(1.03) !important;
+  box-shadow: 0 20px 50px rgba(56, 189, 248, 0.3) !important;
+  z-index: 20 !important;
+}
+
+.hero-image-box:hover,
+html body div.hero-image-box:hover {
+  transform: translateY(-8px) scale(1.02) !important;
+  z-index: 15 !important;
+}
+
+.section-desc {
+  border-left-color: var(--accent-color) !important;
+}
+
+/* Decorative elements */
+.divider, .line {
+  background-color: rgba(255,255,255,0.1) !important;
+}
+
+/* Footer specific */
+.footer-link {
+  color: var(--text-muted) !important;
+  transition: color 0.2s ease !important;
+}
+.footer-link:hover {
+  color: var(--accent-color) !important;
+}
