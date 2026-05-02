@@ -340,6 +340,10 @@ h1, h2, h3, h4, h5, h6,
   letter-spacing: -0.02em !important;
 }
 
+.handwritten {
+  font-family: 'Caveat', cursive !important;
+}
+
 .title-span {
   background: linear-gradient(135deg, var(--accent-color) 0%, #3B82F6 100%) !important;
   -webkit-background-clip: text !important;

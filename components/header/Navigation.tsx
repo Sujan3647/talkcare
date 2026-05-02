@@ -21,7 +21,6 @@ export default function Navigation() {
             fontSize: '0.95rem',
             textDecoration: 'none',
             position: 'relative',
-            paddingBottom: '4px',
           }}
         >
           {link.label}

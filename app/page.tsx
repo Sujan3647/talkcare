@@ -2,6 +2,8 @@
 import Header from '../components/Header';
 import Hero from '../components/Hero';
 import About from '../components/About';
+import Impact from '../components/Impact';
+import Features from '../components/Features';
 import Service from '../components/Service';
 import Counter from '../components/Counter';
 import CaseStudies from '../components/CaseStudies';
@@ -16,6 +18,8 @@ export default function Home() {
       <Header />
       <Hero />
       <About />
+      <Impact />
+      <Features />
       <Service />
       <Counter />
       <CaseStudies />

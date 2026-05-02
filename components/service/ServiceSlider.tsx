@@ -123,8 +123,8 @@ export default function ServiceSlider() {
           
           <div className="center-title-block" style={{ marginBottom: '40px', textAlign: 'center' }}>
             <div className="section-title-box">
-              <h2 className="section-title" style={{ fontSize: 'clamp(2rem, 4vw, 3rem)' }}>
-                <span className="title-span">{category.heading}</span>
+              <h2 className="section-title" style={{ fontSize: 'clamp(1.4rem, 3vw, 2rem)', color: '#000000', WebkitTextFillColor: '#000000', fontFamily: "'Instrument Serif', Georgia, serif", fontWeight: 400, letterSpacing: '0.01em' }}>
+                {category.heading}
               </h2>
             </div>
           </div>

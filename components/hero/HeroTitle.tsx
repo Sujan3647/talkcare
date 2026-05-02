@@ -2,7 +2,7 @@
 
 export default function HeroTitle() {
   return (
-    <div style={{ textAlign: 'center', paddingTop: '120px', paddingBottom: '10px' }}>
+    <div style={{ textAlign: 'left', paddingBottom: '10px' }}>
       <h1 style={{
         fontSize: 'clamp(2.8rem, 6vw, 4.5rem)',
         fontWeight: 700,
@@ -18,12 +18,12 @@ export default function HeroTitle() {
         fontSize: '1.1rem',
         color: '#718096',
         maxWidth: '480px',
-        margin: '0 auto 32px',
+        margin: '0 0 32px 0',
         lineHeight: 1.6
       }}>
         Understanding compassion and guided by empathy every step of the healing way.
       </p>
-      <div style={{ display: 'flex', justifyContent: 'center', gap: '16px', flexWrap: 'wrap' }}>
+      <div style={{ display: 'flex', justifyContent: 'flex-start', gap: '16px', flexWrap: 'wrap' }}>
         <button style={{
           padding: '14px 32px',
           fontSize: '1rem',

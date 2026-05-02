@@ -4,12 +4,26 @@ import HeroMedia from './hero/HeroMedia';
 export default function Hero() {
   return (
     <section style={{
-      background: 'linear-gradient(135deg, rgba(253,235,241,0.4) 0%, rgba(255,255,255,1) 40%, rgba(255,248,235,0.4) 100%)',
-      overflow: 'hidden'
+      overflow: 'hidden',
+      paddingTop: '180px',
+      paddingBottom: '20px'
     }}>
-      <div style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 20px' }}>
-        <HeroTitle />
-        <HeroMedia />
+      <div style={{ 
+        maxWidth: '1200px', 
+        margin: '0 auto', 
+        padding: '0 20px',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'space-between',
+        flexWrap: 'wrap',
+        gap: '40px'
+      }}>
+        <div style={{ flex: '1 1 500px' }}>
+          <HeroTitle />
+        </div>
+        <div style={{ flex: '1 1 300px', display: 'flex', justifyContent: 'center' }}>
+          <HeroMedia />
+        </div>
       </div>
     </section>
   );
