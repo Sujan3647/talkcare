@@ -3,21 +3,25 @@ import React from 'react';
 const features = [
   {
     title: "Individual",
+    subtitle: "Counselling",
     image: "/servicephoto/individualpgoto.png",
     desc: "One-on-one personalized sessions with expert counselors to help you navigate your personal journey."
   },
   {
     title: "Group",
+    subtitle: "Counselling",
     image: "/servicephoto/groupphoto.png",
     desc: "Connect with others in a supportive group environment led by professional therapists."
   },
   {
     title: "Child",
+    subtitle: "Counselling",
     image: "/servicephoto/childabuse.png",
     desc: "Specialized support for children and adolescents to help them express their feelings and build resilience."
   },
   {
     title: "Cyber",
+    subtitle: "Counselling",
     image: "/servicephoto/cyberbully.jpg",
     desc: "Safe and secure online support to address digital harassment, bullying, and online mental health concerns."
   }
@@ -48,12 +52,50 @@ export default function Features() {
           {features.map((feature, index) => (
             <div key={index} className="group">
               {/* Title */}
-              <h3
-                className="text-[0.75rem] font-semibold mb-4 tracking-tight whitespace-nowrap text-center !text-[#2C7A7B]"
-                style={{ fontFamily: "'Onest', sans-serif" }}
-              >
-                {feature.title}
-              </h3>
+              <div style={{ textAlign: 'center', marginBottom: '20px' }}>
+                <h3
+                  style={{
+                    fontFamily: "'Instrument Serif', Georgia, serif",
+                    fontStyle: 'italic',
+                    fontSize: '1.65rem',
+                    lineHeight: 1.15,
+                    color: '#1A202C',
+                    fontWeight: 400,
+                    letterSpacing: '-0.01em',
+                    marginBottom: '4px',
+                    transition: 'color 0.3s ease',
+                  }}
+                  className="group-hover:!text-[#2C7A7B]"
+                >
+                  {feature.title}
+                </h3>
+                <span
+                  style={{
+                    fontFamily: "'Onest', sans-serif",
+                    fontSize: '0.7rem',
+                    fontWeight: 600,
+                    letterSpacing: '0.15em',
+                    textTransform: 'uppercase' as const,
+                    color: '#2C7A7B',
+                    display: 'inline-block',
+                    marginTop: '2px',
+                  }}
+                >
+                  {feature.subtitle}
+                </span>
+                {/* Decorative accent line */}
+                <div
+                  style={{
+                    width: '28px',
+                    height: '2px',
+                    background: 'linear-gradient(90deg, #2C7A7B, #38B2AC)',
+                    margin: '10px auto 0',
+                    borderRadius: '2px',
+                    transition: 'width 0.4s ease',
+                  }}
+                  className="group-hover:!w-[50px]"
+                />
+              </div>
 
               {/* Image */}
               <div className="relative overflow-hidden rounded-2xl mb-5 h-[240px] bg-gray-50">

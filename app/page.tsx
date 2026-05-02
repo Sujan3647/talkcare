@@ -4,6 +4,8 @@ import Hero from '../components/Hero';
 import About from '../components/About';
 import Impact from '../components/Impact';
 import Features from '../components/Features';
+import Solutions from '../components/Solutions';
+import CyberSolutions from '../components/CyberSolutions';
 import Service from '../components/Service';
 import Counter from '../components/Counter';
 import CaseStudies from '../components/CaseStudies';
@@ -20,6 +22,8 @@ export default function Home() {
       <About />
       <Impact />
       <Features />
+      <Solutions />
+      <CyberSolutions />
       <Service />
       <Counter />
       <CaseStudies />

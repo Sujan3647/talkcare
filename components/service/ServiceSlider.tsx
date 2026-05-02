@@ -26,39 +26,6 @@ const getImage = () => {
 
 const categories = [
   {
-    heading: "Feeling low, anxious & overwhelmed",
-    items: [
-      { name: "Anxiety", desc: "Support and strategies to manage anxiety.", image: "/images/service_specific_anxiety_1777564958039.png" },
-      { name: "Depression", desc: "Compassionate care for depression.", image: "/images/stock_depression.jpg" },
-      { name: "Panic attack", desc: "Tools to overcome panic attacks.", image: "/images/stock_panic.jpg" },
-      { name: "Sleep Problem", desc: "Counselling for better rest.", image: "/images/stock_sleep.jpg" },
-      { name: "Stress", desc: "Effective stress management.", image: "/images/stock_stress.jpg" }
-    ]
-  },
-  {
-    heading: "Cyber Counselling",
-    items: [
-      { name: "Fraud", desc: "Support for victims of fraud.", image: getImage() },
-      { name: "Cyber Harassment", desc: "Navigating digital harassment.", image: getImage() },
-      { name: "Cyber bullying", desc: "Help with online bullying.", image: getImage() },
-      { name: "Number Leak", desc: "Counselling for privacy breaches.", image: getImage() },
-      { name: "Leak Data", desc: "Support after data leaks.", image: getImage() },
-      { name: "Financial Fraud", desc: "Coping with financial scams.", image: getImage() },
-      { name: "Cyber blackmailing", desc: "Expert guidance for blackmail victims.", image: getImage() }
-    ]
-  },
-  {
-    heading: "Harassment",
-    items: [
-      { name: "Torture", desc: "Trauma and recovery support.", image: getImage() },
-      { name: "Sexual harassment", desc: "Safe space for survivors.", image: getImage() },
-      { name: "Bullying", desc: "Overcoming bullying trauma.", image: getImage() },
-      { name: "Girls issues", desc: "Dedicated support for young women.", image: getImage() },
-      { name: "Parent issues", desc: "Resolving family conflicts.", image: getImage() },
-      { name: "Personal Problem", desc: "Individualized care for personal struggles.", image: getImage() }
-    ]
-  },
-  {
     heading: "Relationship problems",
     items: [
       { name: "Relationship issues", desc: "Navigating difficult partnerships.", image: getImage() },
