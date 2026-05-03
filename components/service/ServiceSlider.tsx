@@ -24,63 +24,7 @@ const getImage = () => {
   return img;
 };
 
-const categories = [
-  {
-    heading: "Relationship problems",
-    items: [
-      { name: "Relationship issues", desc: "Navigating difficult partnerships.", image: getImage() },
-      { name: "Breakup problem", desc: "Healing after a breakup.", image: getImage() },
-      { name: "One-sided love (love sickness)", desc: "Counselling for love sickness.", image: getImage() }
-    ]
-  },
-  {
-    heading: "Parent Struggles",
-    items: [
-      { name: "Parenting Challenges", desc: "Guidance for raising children.", image: getImage() },
-      { name: "New parent support", desc: "Help for navigating early parenthood.", image: getImage() }
-    ]
-  },
-  {
-    heading: "Family issues",
-    items: [
-      { name: "Divorce problem", desc: "Support during and after divorce.", image: getImage() },
-      { name: "Family conflicts", desc: "Mediation and family healing.", image: getImage() }
-    ]
-  },
-  {
-    heading: "Career Counselling",
-    items: [
-      { name: "School student", desc: "Academic and future planning.", image: getImage() },
-      { name: "College/university student", desc: "Career direction and choices.", image: getImage() },
-      { name: "Working professionals", desc: "Advancement and workplace stress.", image: getImage() }
-    ]
-  },
-  {
-    heading: "Life transition & Identity",
-    items: [
-      { name: "Major life challenges", desc: "Navigating big changes.", image: getImage() },
-      { name: "Grief and loss", desc: "Bereavement counselling.", image: getImage() },
-      { name: "LGBTQ+ Support", desc: "Affirming care and identity support.", image: getImage() }
-    ]
-  },
-  {
-    heading: "Adolescent concerns",
-    items: [
-      { name: "Male", desc: "Specific support for adolescent males.", image: getImage() },
-      { name: "Female", desc: "Specific support for adolescent females.", image: getImage() },
-      { name: "Others", desc: "Inclusive care for all adolescents.", image: getImage() }
-    ]
-  },
-  {
-    heading: "Therapy counselling",
-    items: [
-      { name: "ADHD", desc: "Management and coping strategies.", image: getImage() },
-      { name: "Anger issues", desc: "Techniques for emotional regulation.", image: getImage() },
-      { name: "Bipolar disorder", desc: "Support for mood swings.", image: getImage() },
-      { name: "OCD", desc: "Therapy for obsessive-compulsive traits.", image: getImage() }
-    ]
-  }
-];
+const categories: any[] = [];
 
 export default function ServiceSlider() {
   return (

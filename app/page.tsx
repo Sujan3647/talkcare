@@ -6,10 +6,13 @@ import Impact from '../components/Impact';
 import Features from '../components/Features';
 import Solutions from '../components/Solutions';
 import CyberSolutions from '../components/CyberSolutions';
-import Service from '../components/Service';
-import Counter from '../components/Counter';
-import CaseStudies from '../components/CaseStudies';
-import Testimonials from '../components/Testimonials';
+import RelationshipSolutions from '../components/RelationshipSolutions';
+import TherapySolutions from '../components/TherapySolutions';
+import CareerSolutions from '../components/CareerSolutions';
+import LifeSolutions from '../components/LifeSolutions';
+import AdolescentSolutions from '../components/AdolescentSolutions';
+import ParentSolutions from '../components/ParentSolutions';
+import FamilySolutions from '../components/FamilySolutions';
 import CTA from '../components/CTA';
 import Blog from '../components/Blog';
 import Footer from '../components/Footer';
@@ -24,10 +27,13 @@ export default function Home() {
       <Features />
       <Solutions />
       <CyberSolutions />
-      <Service />
-      <Counter />
-      <CaseStudies />
-      <Testimonials />
+      <RelationshipSolutions />
+      <TherapySolutions />
+      <CareerSolutions />
+      <LifeSolutions />
+      <AdolescentSolutions />
+      <ParentSolutions />
+      <FamilySolutions />
       <CTA />
       <Blog />
       <Footer />
