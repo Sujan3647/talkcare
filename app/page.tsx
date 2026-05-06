@@ -14,7 +14,6 @@ import AdolescentSolutions from '../components/AdolescentSolutions';
 import ParentSolutions from '../components/ParentSolutions';
 import FamilySolutions from '../components/FamilySolutions';
 import CTA from '../components/CTA';
-import Blog from '../components/Blog';
 import Footer from '../components/Footer';
 
 export default function Home() {
@@ -35,7 +34,6 @@ export default function Home() {
       <ParentSolutions />
       <FamilySolutions />
       <CTA />
-      <Blog />
       <Footer />
     </div>
   );

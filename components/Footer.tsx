@@ -16,7 +16,7 @@ export default function Footer() {
         width: '100%',
         height: '1px',
         backgroundColor: '#E2E8F0',
-        marginTop: '60px',
+        marginTop: '0px',
         marginBottom: '20px',
       }}></div>
 
@@ -172,7 +172,7 @@ export default function Footer() {
           color: '#718096',
           margin: 0,
         }}>
-          CareMe&copy;Copyright 2026
+          &copy; 2026 CareMe | All Rights Reserved
         </p>
       </div>
 

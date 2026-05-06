@@ -3,8 +3,8 @@ import Link from "next/link";
 export default function Navigation() {
   const links = [
     { label: "Home", href: "/" },
-    { label: "Experts", href: "/team" },
-    { label: "Programs", href: "/services" },
+    { label: "About", href: "/about" },
+    { label: "Services", href: "/services" },
     { label: "Resources", href: "/blog" },
     { label: "Contact", href: "/contact" },
   ];
