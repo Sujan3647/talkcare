@@ -3,6 +3,7 @@ import WebflowInit from '../components/WebflowInit';
 import './globals.css';
 
 export const metadata = {
+  metadataBase: new URL('https://talkcare.in'),
   title: {
     default: 'Talkcare | Professional Mental Health & Counseling',
     template: '%s | Talkcare',
@@ -20,9 +21,9 @@ export const metadata = {
     description: 'A modern, compassionate mental health solution built for accessibility—delivering seamless care that reduces stress, supports healing, and promotes emotional well-being.',
     images: [
       {
-        url: '/talkcarelogo.svg',
-        width: 1200,
-        height: 630,
+        url: '/logo/talkcare-logo.png',
+        width: 1423,
+        height: 285,
         alt: 'Talkcare Logo',
       },
     ],
@@ -31,7 +32,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Talkcare | Professional Mental Health & Counseling',
     description: 'A modern, compassionate mental health solution built for accessibility—delivering seamless care that reduces stress, supports healing, and promotes emotional well-being.',
-    images: ['/talkcarelogo.svg'],
+    images: ['/logo/talkcare-logo.png'],
   },
   robots: {
     index: true,
@@ -46,7 +47,13 @@ export const metadata = {
   },
 };
 
-export default function RootLayout({ children }) {
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  themeColor: '#2C7A7B',
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html suppressHydrationWarning data-wf-domain="talkcare-ttm.webflow.io" data-wf-page="691dbb33dcbaff7bc4d82a63" data-wf-site="691dbb31dcbaff7bc4d82933" lang="en">
       <head>
@@ -64,8 +71,6 @@ export default function RootLayout({ children }) {
         `}} />
         <link href="https://fonts.googleapis.com" rel="preconnect" />
         <link href="https://fonts.gstatic.com" rel="preconnect" crossOrigin="anonymous" />
-        <link href="/talkcarelogo.svg" rel="shortcut icon" type="image/svg+xml" />
-        <link href="/talkcarelogo.svg" rel="apple-touch-icon" />
       </head>
       <body suppressHydrationWarning className="body">
         {children}
@@ -77,8 +82,12 @@ export default function RootLayout({ children }) {
         <Script id="w-mod-js" strategy="beforeInteractive">
           {`!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);`}
         </Script>
-        <Script src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=691dbb31dcbaff7bc4d82933" strategy="lazyOnload" crossOrigin="anonymous" />
-        <Script src="https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/js/webflow.86d400d8.e198dab1c5cd01c3.js" strategy="lazyOnload" crossOrigin="anonymous" />
+        {/* Webflow needs jQuery to be fully loaded first; loading both with
+            lazyOnload raced and threw "c is not a function" / "reading 'extend'". */}
+        <Script id="webflow-loader" strategy="lazyOnload">
+          {`(function(){function l(src,cb){var e=document.createElement('script');e.src=src;e.crossOrigin='anonymous';if(cb)e.onload=cb;document.body.appendChild(e);}
+          l('https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=691dbb31dcbaff7bc4d82933',function(){l('https://cdn.prod.website-files.com/691dbb31dcbaff7bc4d82933/js/webflow.86d400d8.e198dab1c5cd01c3.js');});})();`}
+        </Script>
         <Script src="https://cdn.prod.website-files.com/gsap/3.14.2/gsap.min.js" strategy="beforeInteractive" />
         <Script src="https://unpkg.com/lenis@1.3.1/dist/lenis.min.js" strategy="beforeInteractive" />
         <Script id="lenis-config" strategy="lazyOnload">

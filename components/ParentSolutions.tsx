@@ -115,7 +115,7 @@ export default function ParentSolutions() {
 
         {/* CTA */}
         <div style={{ textAlign: 'center', marginTop: '54px' }}>
-          <Link href="/contact" style={{
+          <Link href="/appointment?service=parent-counselling" style={{
             display: 'inline-flex',
             alignItems: 'center',
             padding: '12px 32px',

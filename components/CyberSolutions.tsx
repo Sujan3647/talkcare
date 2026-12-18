@@ -59,7 +59,7 @@ export default function CyberSolutions() {
 
         {/* Single Book Now button */}
         <div className="cyber-cta">
-          <Link href="/contact" className="cyber-btn">
+          <Link href="/appointment?service=cyber-counselling" className="cyber-btn">
             Book Now
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ marginLeft: '8px' }}>
               <line x1="5" y1="12" x2="19" y2="12" />

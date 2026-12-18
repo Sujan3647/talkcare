@@ -115,7 +115,7 @@ export default function FamilySolutions() {
 
         {/* CTA */}
         <div style={{ textAlign: 'center', marginTop: '54px' }}>
-          <Link href="/contact" style={{
+          <Link href="/appointment?service=family-counselling" style={{
             display: 'inline-flex',
             alignItems: 'center',
             padding: '12px 32px',

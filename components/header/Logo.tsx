@@ -1,10 +1,15 @@
 import Link from "next/link";
 
-export default function Logo() {
+export default function Logo({ height = 44 }: { height?: number }) {
   return (
     <div style={{ flexShrink: 0 }}>
-      <Link href="/" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center' }}>
-        <img src="/logo/caremelogo.png" alt="CareMe" style={{ height: '85px', width: 'auto', maxWidth: 'none', display: 'block', visibility: 'visible', opacity: 1 }} />
+      <Link href="/" aria-label="TalkCare home" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center' }}>
+        <img
+          src="/logo/talkcare-logo.png"
+          alt="TalkCare"
+          className="tc-logo-img"
+          style={{ height: `${height}px`, width: 'auto', maxWidth: 'none', display: 'block' }}
+        />
       </Link>
     </div>
   );

@@ -118,7 +118,7 @@ export default function AdolescentSolutions() {
 
         {/* CTA */}
         <div style={{ textAlign: 'center', marginTop: '44px' }}>
-          <Link href="/contact" style={{
+          <Link href="/appointment?service=adolescent-counselling" style={{
             display: 'inline-flex',
             alignItems: 'center',
             padding: '12px 32px',

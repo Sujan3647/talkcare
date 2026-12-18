@@ -7,6 +7,9 @@ export default function WebflowInit() {
   const pathname = usePathname();
 
   useEffect(() => {
+    // Webflow interactions only describe the home page's elements; running
+    // them elsewhere throws inside Webflow's script.
+    if (pathname !== "/") return;
     // Timeout added to ensure DOM nodes are fully rendered by React
     const timeoutId = setTimeout(() => {
       if (typeof window !== "undefined" && (window as any).Webflow) {

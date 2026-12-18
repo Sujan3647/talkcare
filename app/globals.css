@@ -1,4 +1,23 @@
-@import "tailwindcss";
+/* Tailwind utilities are imported WITHOUT a cascade layer on purpose: the
+   Webflow stylesheet in layout.tsx is unlayered, and unlayered CSS always
+   beats layered CSS, which silently disabled utilities like bg-* and text-*. */
+@layer theme, base;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+@theme {
+  --color-brand: #2C7A7B;
+  --color-brand-dark: #234E52;
+  --color-brand-light: #E8F3F3;
+  --color-teal: #0E9CA1;
+  --color-navy: #0B1F4D;
+  --color-ink: #1A202C;
+  --color-muted: #718096;
+  --color-sun: #F6C94E;
+  --font-sans: 'Onest', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Instrument Serif', Georgia, serif;
+}
 
 /* Hide "Made with Webflow" badge */
 .w-webflow-badge, 
@@ -332,7 +351,7 @@ header, .navbar.w-nav, .header .navbar, [role="banner"].navbar,
 }
 
 /* Typography Overrides */
-h1, h2, h3, h4, h5, h6, 
+:where(h1, h2, h3, h4, h5, h6):where(:not(.tc *)), 
 .big-title, .section-title, .heading, .title, 
 .service-title, .blog-title, .footer-title {
   color: var(--text-main) !important;
@@ -365,7 +384,7 @@ h1, h2, h3, h4, h5, h6,
   color: var(--text-main) !important; /* Overriding to dark text for light mode */
 }
 
-p, .paragraph, .section-desc, .desc, .service-desc, .blog-desc {
+:where(p):where(:not(.tc *)), .paragraph, .section-desc, .desc, .service-desc, .blog-desc {
   color: var(--text-muted) !important;
   line-height: 1.6 !important;
 }
@@ -446,3 +465,39 @@ html body div.hero-image-box:hover {
 .footer-link:hover {
   color: var(--accent-color) !important;
 }
+
+/* ===== TalkCare inner pages (.tc scope) ===== */
+.tc {
+  font-family: 'Onest', ui-sans-serif, system-ui, sans-serif;
+  color: #1A202C;
+}
+.tc .font-display { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; }
+.tc-header { transition: background-color .3s ease, box-shadow .3s ease, padding .3s ease; }
+header.tc-header.is-scrolled {
+  background-color: rgba(255, 255, 255, 0.94) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  box-shadow: 0 2px 20px rgba(15, 31, 77, 0.08) !important;
+}
+.tc-field {
+  width: 100%;
+  border: 1px solid #CBD5E0;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 16px; /* 16px stops iOS zooming into inputs */
+  color: #1A202C;
+  background: #fff;
+  outline: none;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+.tc-field:focus { border-color: #2C7A7B; box-shadow: 0 0 0 3px rgba(44, 122, 123, .15); }
+.tc-field[aria-invalid="true"] { border-color: #E53E3E; }
+.tc-prose p { margin: 0 0 1.1em; line-height: 1.8; color: #4A5568; }
+.tc-prose h2 { font-size: 1.5rem; font-weight: 700; margin: 1.8em 0 .6em; color: #1A202C; }
+.tc-prose ul { list-style: disc; padding-left: 1.25em; margin: 0 0 1.1em; color: #4A5568; }
+.tc-prose li { margin: .35em 0; line-height: 1.7; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+/* Webflow's base `button { border: 0 }` removes border-style, so Tailwind
+   border-* utilities on buttons drew nothing. Width still defaults to 0. */
+.tc button { border-style: solid; }

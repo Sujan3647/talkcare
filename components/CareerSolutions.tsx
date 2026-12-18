@@ -58,7 +58,7 @@ export default function CareerSolutions() {
 
         {/* CTA */}
         <div className="career-cta">
-          <Link href="/contact" className="career-btn">
+          <Link href="/appointment?service=career-counselling" className="career-btn">
             Book Now
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ marginLeft: '8px' }}>
               <line x1="5" y1="12" x2="19" y2="12" />

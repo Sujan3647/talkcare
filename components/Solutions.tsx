@@ -58,7 +58,7 @@ export default function Solutions() {
 
         {/* Single Book Now button */}
         <div className="solutions-cta">
-          <Link href="/contact" className="solutions-btn">
+          <Link href="/appointment?service=mental-health" className="solutions-btn">
             Book Now
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" style={{ marginLeft: '8px' }}>
               <line x1="5" y1="12" x2="19" y2="12" />

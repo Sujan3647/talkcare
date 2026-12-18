@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 
 export default function HeroTitle() {
   return (
@@ -33,7 +34,9 @@ export default function HeroTitle() {
           </p>
 
           <div className="hero-buttons" style={{ display: 'flex', gap: '16px', flexWrap: 'wrap', width: '100%' }}>
-            <button className="hero-btn" style={{
+            <Link href="/appointment" className="hero-btn" style={{
+              display: 'inline-block',
+              textDecoration: 'none',
               padding: '14px 32px',
               fontSize: '1rem',
               fontWeight: 600,
@@ -45,12 +48,14 @@ export default function HeroTitle() {
               transition: 'transform 0.2s ease, box-shadow 0.2s ease',
               boxShadow: '0 4px 14px rgba(246,201,78,0.35)'
             }}
-              onMouseOver={(e: React.MouseEvent<HTMLButtonElement>) => { e.currentTarget.style.transform = 'translateY(-2px)'; e.currentTarget.style.boxShadow = '0 6px 20px rgba(246,201,78,0.5)'; }}
-              onMouseOut={(e: React.MouseEvent<HTMLButtonElement>) => { e.currentTarget.style.transform = 'translateY(0)'; e.currentTarget.style.boxShadow = '0 4px 14px rgba(246,201,78,0.35)'; }}
+              onMouseOver={(e: React.MouseEvent<HTMLAnchorElement>) => { e.currentTarget.style.transform = 'translateY(-2px)'; e.currentTarget.style.boxShadow = '0 6px 20px rgba(246,201,78,0.5)'; }}
+              onMouseOut={(e: React.MouseEvent<HTMLAnchorElement>) => { e.currentTarget.style.transform = 'translateY(0)'; e.currentTarget.style.boxShadow = '0 4px 14px rgba(246,201,78,0.35)'; }}
             >
               Start Your Journey
-            </button>
-            <button className="hero-btn hero-btn-2" style={{
+            </Link>
+            <Link href="/appointment?type=intro" className="hero-btn hero-btn-2" style={{
+              display: 'inline-block',
+              textDecoration: 'none',
               padding: '14px 32px',
               fontSize: '1rem',
               fontWeight: 600,
@@ -61,11 +66,11 @@ export default function HeroTitle() {
               cursor: 'pointer',
               transition: 'all 0.2s ease'
             }}
-              onMouseOver={(e: React.MouseEvent<HTMLButtonElement>) => { e.currentTarget.style.backgroundColor = '#1A202C'; e.currentTarget.style.color = '#fff'; }}
-              onMouseOut={(e: React.MouseEvent<HTMLButtonElement>) => { e.currentTarget.style.backgroundColor = 'transparent'; e.currentTarget.style.color = '#1A202C'; }}
+              onMouseOver={(e: React.MouseEvent<HTMLAnchorElement>) => { e.currentTarget.style.backgroundColor = '#1A202C'; e.currentTarget.style.color = '#fff'; }}
+              onMouseOut={(e: React.MouseEvent<HTMLAnchorElement>) => { e.currentTarget.style.backgroundColor = 'transparent'; e.currentTarget.style.color = '#1A202C'; }}
             >
               Try Session
-            </button>
+            </Link>
           </div>
         </div>
 

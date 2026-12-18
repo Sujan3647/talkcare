@@ -6,7 +6,7 @@ export default function AboutDetails() {
       <div>
         <h3 className="about-title" style={{ fontFamily: "'Caveat', cursive", fontSize: '2rem' }}>Here, we detox body and relax your mind</h3>
         <p className="section-desc" style={{ fontFamily: "'Onest', sans-serif", fontSize: '1.1rem', lineHeight: 1.7 }}>
-          <span style={{ color: '#2C7A7B' }}>CareMe helps you deal with career, relationship, and personal challenges.</span> Whether you&apos;re feeling anxious or overwhelmed, we&apos;re here to support you with care and understanding.
+          <span style={{ color: '#2C7A7B' }}>TalkCare helps you deal with career, relationship, and personal challenges.</span> Whether you&apos;re feeling anxious or overwhelmed, we&apos;re here to support you with care and understanding.
         </p>
       </div>
       <div className="section-btn-box">

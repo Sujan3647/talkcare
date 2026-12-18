@@ -99,7 +99,7 @@ export default function WhyChoose() {
           letterSpacing: '-0.02em',
           lineHeight: 1.1,
           margin: '0 0 24px',
-        }}>Why Choose CareMe?</h2>
+        }}>Why Choose TalkCare?</h2>
 
         {/* ── Subtitle + Button ── */}
         <div style={{
