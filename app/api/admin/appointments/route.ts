@@ -24,18 +24,18 @@ const GLOBAL_FAIL_LIMIT = 30;
 const GLOBAL_FAIL_WINDOW = 60 * 60_000;
 
 /** Returns a response to send if the request must be refused, else null. */
-function check(req: Request) {
+async function check(req: Request) {
   const key = `adminfail:${clientIp(req)}`;
-  const locked = isLimited(key, FAIL_LIMIT, FAIL_WINDOW) || isLimited('adminfail:all', GLOBAL_FAIL_LIMIT, GLOBAL_FAIL_WINDOW);
+  const locked = (await isLimited(key, FAIL_LIMIT, FAIL_WINDOW)) || (await isLimited('adminfail:all', GLOBAL_FAIL_LIMIT, GLOBAL_FAIL_WINDOW));
   if (locked) return tooMany(locked, `Too many wrong passwords. Try again in ${Math.ceil(locked / 60)} minutes.`);
   if (!authorised(req)) {
     if (process.env.ADMIN_PASSWORD) {
-      rateLimit(key, FAIL_LIMIT, FAIL_WINDOW);
-      rateLimit('adminfail:all', GLOBAL_FAIL_LIMIT, GLOBAL_FAIL_WINDOW);
+      await rateLimit(key, FAIL_LIMIT, FAIL_WINDOW);
+      await rateLimit('adminfail:all', GLOBAL_FAIL_LIMIT, GLOBAL_FAIL_WINDOW);
     }
     return deny();
   }
-  clearLimit(key);
+  await clearLimit(key);
   return null;
 }
 
@@ -48,7 +48,7 @@ function deny() {
 }
 
 export async function GET(req: Request) {
-  const refused = check(req);
+  const refused = await check(req);
   if (refused) return refused;
   try {
     const [appointments, messages] = await Promise.all([db().listAppointments(), db().listMessages()]);
@@ -61,7 +61,7 @@ export async function GET(req: Request) {
 
 export async function PATCH(req: Request) {
   if (!sameOrigin(req)) return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
-  const refused = check(req);
+  const refused = await check(req);
   if (refused) return refused;
   const { id, status } = await readJson(req, 1024).catch(() => ({}) as Record<string, unknown>);
   if (typeof id !== 'string' || !STATUSES.includes(status as AppointmentStatus)) return NextResponse.json({ error: 'Invalid update' }, { status: 400 });

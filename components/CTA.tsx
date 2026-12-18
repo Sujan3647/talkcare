@@ -165,7 +165,7 @@ export default function CTA() {
 
         .cta-pro-eyebrow span {
           font-family: 'Onest', sans-serif;
-          font-size: 0.72rem;
+          font-size: 0.75rem;
           font-weight: 600;
           letter-spacing: 0.18em;
           text-transform: uppercase;

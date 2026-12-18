@@ -1,10 +1,11 @@
 import { NextResponse } from 'next/server';
+import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 
 /* ───────────── Rate limiting ─────────────
-   In-memory sliding window, per server process. That fully protects a single
-   Node server (`next start`, a VPS, Render, Railway). On multi-instance or
-   serverless hosting each instance keeps its own counts — swap `hits` for a
-   shared store (e.g. Upstash Redis) there. */
+   Sliding window. When Supabase is configured the counts live in the database
+   (supabase/rate-limits.sql), so limits hold across every server instance —
+   important on Vercel, where many instances run at once. Without Supabase, or
+   if the database can't be reached, an in-memory counter is used instead. */
 
 type Bucket = number[]; // request timestamps (ms)
 const hits = new Map<string, Bucket>();
@@ -16,29 +17,56 @@ function sweep(now: number) {
   for (const [k, b] of hits) if (!b.length || now - b[b.length - 1] > 60 * 60_000) hits.delete(k);
 }
 
-/** Records one hit for `key`; returns whether it is within `limit` per `windowMs`. */
-export function rateLimit(key: string, limit: number, windowMs: number) {
+/** In-memory check; returns seconds to wait (0 = allowed). */
+function memHit(key: string, limit: number, windowMs: number, record: boolean) {
   const now = Date.now();
   sweep(now);
   const recent = (hits.get(key) || []).filter((t) => now - t < windowMs);
   if (recent.length >= limit) {
     hits.set(key, recent);
-    return { ok: false, retryAfter: Math.ceil((windowMs - (now - recent[0])) / 1000) };
+    return Math.ceil((windowMs - (now - recent[0])) / 1000);
   }
-  recent.push(now);
+  if (record) recent.push(now);
   hits.set(key, recent);
-  return { ok: true, retryAfter: 0 };
+  return 0;
 }
 
-/** Checks a limit without recording a hit (used for login lockouts). */
-export function isLimited(key: string, limit: number, windowMs: number) {
-  const now = Date.now();
-  const recent = (hits.get(key) || []).filter((t) => now - t < windowMs);
-  return recent.length >= limit ? Math.ceil((windowMs - (now - recent[0])) / 1000) : 0;
+let sb: SupabaseClient | null | undefined;
+function store() {
+  if (sb !== undefined) return sb;
+  const url = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  sb = url && key ? createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } }) : null;
+  return sb;
 }
 
-export function clearLimit(key: string) {
+async function hit(key: string, limit: number, windowMs: number, record: boolean) {
+  const local = memHit(key, limit, windowMs, record); // always kept as a backup
+  const client = store();
+  if (!client) return local;
+  const { data, error } = await client.rpc('rl_hit', { p_key: key, p_limit: limit, p_window_ms: windowMs, p_record: record });
+  if (error || typeof data !== 'number') {
+    console.error('Rate limit store unavailable, using in-memory limit', error?.message);
+    return local;
+  }
+  return data;
+}
+
+/** Records one hit for `key`; returns whether it is within `limit` per `windowMs`. */
+export async function rateLimit(key: string, limit: number, windowMs: number) {
+  const retryAfter = await hit(key, limit, windowMs, true);
+  return { ok: retryAfter === 0, retryAfter };
+}
+
+/** Checks a limit without recording a hit (used for login lockouts). Returns seconds to wait, 0 if allowed. */
+export async function isLimited(key: string, limit: number, windowMs: number) {
+  return hit(key, limit, windowMs, false);
+}
+
+export async function clearLimit(key: string) {
   hits.delete(key);
+  const client = store();
+  if (client) await client.rpc('rl_clear', { p_key: key }).then(({ error }) => error && console.error('rl_clear failed', error.message));
 }
 
 export function clientIp(req: Request) {
@@ -96,7 +124,7 @@ export async function guard(
   opts: { name: string; limit: number; windowMs: number; maxBytes: number; key?: string },
 ): Promise<{ body: Record<string, unknown>; res?: undefined } | { res: NextResponse; body?: undefined }> {
   if (!sameOrigin(req)) return { res: NextResponse.json({ error: 'Forbidden' }, { status: 403 }) };
-  const rl = rateLimit(`${opts.name}:${opts.key || clientIp(req)}`, opts.limit, opts.windowMs);
+  const rl = await rateLimit(`${opts.name}:${opts.key || clientIp(req)}`, opts.limit, opts.windowMs);
   if (!rl.ok) return { res: tooMany(rl.retryAfter) };
   try {
     return { body: await readJson(req, opts.maxBytes) };

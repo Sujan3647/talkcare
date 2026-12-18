@@ -121,7 +121,7 @@ export default function Counter() {
         <div style={{ textAlign: 'center', marginBottom: '70px' }}>
           <p style={{
             fontFamily: "'Onest', sans-serif",
-            fontSize: '0.72rem',
+            fontSize: '0.75rem',
             fontWeight: 600,
             letterSpacing: '0.2em',
             textTransform: 'uppercase' as const,

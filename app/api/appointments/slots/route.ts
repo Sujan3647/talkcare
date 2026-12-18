@@ -6,7 +6,7 @@ import { SLOT_TIMES, isClosedDay, isValidSlot, parseISODate } from '../../../../
 export const dynamic = 'force-dynamic';
 
 export async function GET(req: Request) {
-  const rl = rateLimit(`slots:${clientIp(req)}`, 60, 60_000);
+  const rl = await rateLimit(`slots:${clientIp(req)}`, 60, 60_000);
   if (!rl.ok) return tooMany(rl.retryAfter);
   const date = new URL(req.url).searchParams.get('date') || '';
   if (!parseISODate(date)) return NextResponse.json({ error: 'Invalid date' }, { status: 400 });

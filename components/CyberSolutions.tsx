@@ -88,7 +88,7 @@ export default function CyberSolutions() {
 
         .cyber-label {
           font-family: 'Onest', sans-serif;
-          font-size: 0.72rem;
+          font-size: 0.75rem;
           font-weight: 600;
           letter-spacing: 0.2em;
           text-transform: uppercase;
