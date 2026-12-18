@@ -2,3 +2,5 @@
 /.next
 /data
 .env*.local
+.vercel
+.env*
